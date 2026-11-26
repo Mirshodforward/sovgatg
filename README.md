@@ -150,9 +150,9 @@ shu mantiqni davom ettiring — bitta sahifa bitta niyat.
    qolmasin.
 3. **Google Business / kanal** — `src/site.js` dagi `sameAs` ro'yxatiga ijtimoiy
    tarmoq havolalarini qo'shing.
-4. **Analitika** — sahifalarda Vercel Web Analytics skripti turibdi (`src/layout.js` oxiridagi
-   `/_vercel/insights/script.js`), lekin 2026-11-26 dan sayt Vercel'da emas — u ma'lumot yig'maydi.
-   Boshqa analitika (masalan, Yandex Metrika) ulanmaguncha tashriflar hisoblanmaydi.
+4. **Analitika** — tashriflarni o'z analitikamiz yig'adi: Tashrif, panel https://vercel.starstg.uz
+   (to'rttala sayt bitta panelda). Sayt kodi o'zgarmagan: `src/layout.js` oxiridagi
+   `/_vercel/insights/script.js` manzilida server (nginx) endi Tashrif skriptini beradi.
 5. **Yangi maqolalar** — mavsumiy so'rovlar uchun alohida sahifalar
    (`/yangi-yil-sovgasi/`, `/8-mart-sovga/`) eng tez natija beradi.
 
