@@ -30,7 +30,7 @@ cd dist && python3 -m http.server 8899
 ### Logo va rasmlar
 
 Logo, favicon va ikonkalar `assets/` da tayyor holda saqlanadi — build ularni
-faqat nusxalaydi (Vercel Linux'da build qiladi, u yerda rasm vositalari yo'q).
+faqat nusxalaydi (build serverda, Linux'da ishlaydi, u yerda rasm vositalari yo'q).
 Logo o'zgarsa, yangi kvadrat logoni (bir xil fonda) `brand/logo.png` ga qo'ying:
 
 ```bash
@@ -42,17 +42,16 @@ Natijani commit qiling.
 
 ## Deploy
 
-**nginx (o'z server):**
+Sayt o'z serverimizda turadi (nginx, 2026-11-26 gacha Vercel'da edi). `main` ga push qilingach server
+2 daqiqa ichida o'zi `node build.js` ni ishga tushiradi va yangi `dist/` ni saytga chiqaradi — qo'lda
+hech narsa qilish shart emas. Build yoki tekshiruv o'tmasa saytda oldingi versiya qoladi va Telegram'ga
+xabar keladi.
 
-```bash
-node build.js
-rsync -av --delete dist/ user@server:/var/www/sovgatg.uz/
-```
+Qo'lda qayta chiqarish: `ssh root@<server> site-build sovgatg --force`. Server sozlamasi (nginx, HTTPS,
+build skriptlari) — avtoblogyoz loyihasida, `scripts/sites/`. `vercel.json` dagi qoidalar (oxirgi slash,
+www → asosiy domen, kesh, sarlavhalar) nginx'da takrorlangan.
 
-`nginx.conf.example` faylini `/etc/nginx/sites-available/sovgatg.uz` ga
-ko'chiring va `certbot --nginx -d sovgatg.uz -d www.sovgatg.uz` bilan TLS oling.
-
-**Netlify / Vercel / Cloudflare Pages:** build buyrug'i `node build.js`,
+**Boshqa hosting (Netlify / Vercel / Cloudflare Pages):** build buyrug'i `node build.js`,
 chiqish papkasi `dist`. `_redirects` faylini `dist/` ga ko'chiring.
 
 ---
@@ -151,8 +150,9 @@ shu mantiqni davom ettiring — bitta sahifa bitta niyat.
    qolmasin.
 3. **Google Business / kanal** — `src/site.js` dagi `sameAs` ro'yxatiga ijtimoiy
    tarmoq havolalarini qo'shing.
-4. **Analitika** — Vercel Web Analytics ulangan (`src/layout.js` oxiridagi
-   `/_vercel/insights/script.js`). Natijalar Vercel → Analytics bo'limida.
+4. **Analitika** — sahifalarda Vercel Web Analytics skripti turibdi (`src/layout.js` oxiridagi
+   `/_vercel/insights/script.js`), lekin 2026-11-26 dan sayt Vercel'da emas — u ma'lumot yig'maydi.
+   Boshqa analitika (masalan, Yandex Metrika) ulanmaguncha tashriflar hisoblanmaydi.
 5. **Yangi maqolalar** — mavsumiy so'rovlar uchun alohida sahifalar
    (`/yangi-yil-sovgasi/`, `/8-mart-sovga/`) eng tez natija beradi.
 
