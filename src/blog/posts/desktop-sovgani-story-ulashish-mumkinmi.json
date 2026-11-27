@@ -1,0 +1,69 @@
+{
+  "slug": "desktop-sovgani-story-ulashish-mumkinmi",
+  "date": "2026-11-27",
+  "reviewed": "2026-11-27",
+  "category": "qollanma",
+  "title": "Telegram Desktop’dan sovg‘a story’si qo‘ysa bo‘ladimi: gift va NFT",
+  "excerpt": "Telegram Desktop’dan story qo‘yish rasman tasdiqlanmagan: story yaratish faqat iOS va Android uchun tasvirlangan. Sovg‘ani esa kompyuterdan ham @username orqali yuborasiz.",
+  "content": "## Tabrik story’si uchun telefon kerakmi?\n\nHozircha ha, story’ni telefondan joylagan ishonchliroq. Telegram’ning [rasmiy Stories sahifasida](https://telegram.org/tour/stories) story yaratish faqat iOS va Android uchun tasvirlangan. iOS’da chatlar ro‘yxatidagi [+] tugmasi, Android’da esa kamera belgisi bosiladi. Kompyuter versiyasi u yerda umuman tilga olinmagan.\n\nStory joylash huquqi hammada bor. O‘sha sahifaga ko‘ra, har qanday Telegram foydalanuvchisi story ko‘ra oladi, joylay oladi va unga munosabat bildira oladi. Gap faqat qaysi qurilmadan qilinishida.\n\nSovg‘a qiluvchi uchun bu ikki alohida ish:\n\n- **Sovg‘ani yuborish.** Kompyuterdan ham, telefondan ham bo‘ladi. Gift, NFT yoki Premium do‘stingizning @username’iga ketadi.\n- **Tabrik story’sini joylash.** Buni hozircha telefondan qilasiz.\n\nGift yoki NFT sovg‘ani bitta tugma bilan story’ga ulashish mumkinmi, bu maqolada tasdiqlanmagan. Ilovangizda sovg‘a oynasini ochib, bunday tugma bor-yo‘qligini o‘zingiz tekshiring.\n\n## Canary yangilanishi haqidagi post sovg‘a qiluvchi uchun nimani anglatadi?\n\nTelegram kanallarida tarqalgan bir postda Telegram Desktop’ning Canary sinov yig‘ilishiga story joylash qo‘shilgani aytilgan. Bunga rasmiy tasdiq topilmadi: telegram.org sahifalarida na shu versiya, na kompyuterdan story joylash haqida ma’lumot bor. Postdagi «Desktop avval story’ni faqat ko‘rsatardi» degan gap ham tasdiqlanmagan.\n\n> Sovg‘a yuborish tartibi o‘zgarmagan: gift, NFT, Premium va Stars hamon oluvchining @username’i orqali ketadi.\n\nTelegram haqidagi bunday xabarlar oldin ham chiqqan. Ularning qaysi qismi rasmiy ekanini [Telegram beta yangiliklari](/blog/telegram-beta-profil-balans-qr-kod-sovga/) va [Desktop’dagi @wallet hamyon](/blog/telegram-desktop-wallet-ichki-hamyon-sovga/) haqidagi maqolalarda tahlil qilganmiz.\n\nKimdir sizga Telegram’ning «maxsus» yoki «yangilangan» versiyasini fayl qilib yuborsa, uni o‘rnatmang. Ilovani faqat [telegram.org saytidan](https://telegram.org) yuklab oling. Tasdiqlash kodini hech kimga aytmang.\n\n## Sovg‘a story’si bilan qaysi ishni kompyuterdan, qaysisini telefondan qilasiz?\n\nJadval [Telegram Stories sahifasi](https://telegram.org/tour/stories) va SovgaTG xizmati qoidalariga asoslangan.\n\n| Amal | Telefon (iOS, Android) | Kompyuter (Desktop) |\n|---|---|---|\n| Sovg‘ani @username orqali yuborish | Ishlaydi, bot telefonda ochiladi | Ishlaydi, bot Desktop’da ham ochiladi |\n| Story yaratish | [+] (iOS) yoki kamera belgisi (Android) | Rasmiy tasdiq yo‘q |\n| Story’ni tahrirlash | Faqat story joylangan qurilmada | Telefonda joylangan story kompyuterdan tahrirlanmaydi |\n| Kim ko‘rishini o‘zgartirish | Story faol turganda mumkin | Story faol turganda mumkin |\n| Gift yoki NFT’ni story’ga bevosita ulashish | Ilovada tekshiring | Tasdiqlanmagan |\n\nKompyuterda ikki ish qulay: sovg‘ani tanlab to‘lash va keyin story’ni kim ko‘rishini boshqarish. Story yaratish va tahrirlash telefonda qoladi.\n\n## Do‘stga sovg‘a yuborib, tabrik story’sini qanday joylaysiz?\n\nAvval sovg‘a, keyin story.\n\n1. Sovg‘ani tanlang: oddiy gift, kolleksion NFT yoki Premium. Oddiy sovg‘a uchun [Telegram sovg‘a yuborish](/telegram-sovga-yuborish/) sahifasiga qarang. NFT nusxasini do‘stingizning didiga qarab qanday tanlash haqida [tug‘ilgan kunga NFT sovg‘a](/blog/tugilgan-kunga-nft-sovga-tanlash/) maqolasida yozganmiz.\n2. Kompyuterda yoki telefonda botni oching: [@StarsPaymee_bot](https://t.me/StarsPaymee_bot). Do‘stingizning @username’ini kiriting va so‘mda to‘lang: Uzcard, Humo, Click, Payme, Paynet yoki bot balansi orqali. Aniq narxni botda tekshiring.\n3. Sovg‘a yetganini tekshiring. Gift @username orqali taxminan 10 soniyada boradi. Yetkazilmasa, to‘langan summa balansga to‘liq qaytadi.\n4. Story uchun rasm tayyorlang: tabrik kartasi, sovg‘a tasviri yoki ikkalangizning suratingiz. Kompyuterda tayyorlagan bo‘lsangiz, faylni telefonga o‘tkazing.\n5. Telefonda chatlar ro‘yxatini oching va [+] (iOS) yoki kamera belgisini (Android) bosing.\n6. Kim ko‘rishini tanlab, story’ni joylang. Matnni keyin tuzatish kerak bo‘lsa, buni ham shu telefondan qilasiz.\n\n## Kutilmagan sovg‘a sirini story buzib qo‘ymasligi uchun kim ko‘rishini qanday tanlaysiz?\n\n[Telegram FAQ sahifasiga](https://telegram.org/faq) ko‘ra, story joylayotganda uni kim ko‘rishini tanlaysiz: hamma, kontaktlaringiz, yaqin do‘stlar yoki o‘zingiz belgilagan odamlar ro‘yxati. Kutilmagan sovg‘ada hamma narsa shu tanlovga bog‘liq.\n\n- **Sovg‘a hali yetmagan bo‘lsa.** Story’ni do‘stingiz kirmagan ro‘yxatga qo‘ying yoki sovg‘a yetguncha kuting.\n- **Sovg‘a yetgandan keyin.** Story faol turgan paytda auditoriyani kengaytirish mumkin. Telegram buni istalgan qurilmangizdan, jumladan kompyuterdan qilishga ruxsat beradi.\n- **Anonim yuborgan bo‘lsangiz.** Story’ni o‘z profilingizga qo‘ysangiz, sovg‘a sizdan ekani bilinib qoladi. Sirni saqlamoqchi bo‘lsangiz, story’dan voz keching.\n- **Chek va bot oynasi.** Story’ga to‘lov chekining yoki bot oynasining skrinshotini qo‘ymang: unda karta yoki buyurtma ma’lumotlari ko‘rinib qolishi mumkin.\n\n## Do‘stingiz olgan gift yoki NFT’ni story’da qanday ko‘rsatadi?\n\nSovg‘ani olgan odam ham uni story’da ko‘rsatgisi kelishi mumkin. Rasmiy manbalarda sovg‘ani story’ga bevosita ulashish usuli tasvirlanmagan, shuning uchun oddiy yo‘lni tavsiya qiling:\n\n- profildagi sovg‘alar bo‘limini ochib, sovg‘aning skrinshotini oladi;\n- skrinshotni telefonda story qilib joylaydi va kim ko‘rishini tanlaydi;\n- skrinshot kompyuterda olingan bo‘lsa, avval faylni telefonga o‘tkazadi.\n\nDo‘stingiz sovg‘ani profilida qanday ko‘rsatishini o‘zi hal qiladi. Bu haqda [sovg‘ani profildan o‘chirish](/blog/sovgani-profildan-ochirish-yuboruvchiga-nima/) maqolasida yozganmiz.\n\nQimmat NFT sovg‘a story’da ko‘ringach, notanishlar «sotib olaman» yoki «tekshirib beraman» deb yozishi mumkin. Do‘stingizni oldindan ogohlantiring: ular yuborgan havolani ochmasin, kod bermasin. [Soxta sovg‘a havolasi](/blog/soxta-sovga-havolasi-akkaunt-cheklovi/) haqidagi maqolada bunday holatlarni batafsil ko‘rib chiqqanmiz.\n\n## Tabrikdagi ism yoki sana xato chiqsa, kompyuter yordam beradimi?\n\nQisman. Telegram qoidasiga ko‘ra, story’ni faqat u joylangan qurilmada tahrirlash mumkin. Telefondan joylagan bo‘lsangiz, ismdagi yoki sanadagi xatoni o‘sha telefondan tuzatasiz.\n\nKompyuterdan bitta ishni qila olasiz: story’ni kim ko‘rishini o‘zgartirish. Masalan, ishda xatoni payqab qoldingiz, telefon esa uyda. Story’ni vaqtincha faqat o‘zingiz tanlagan bir-ikki kishiga ko‘rinadigan qilib qo‘yasiz, uyga borgach tuzatasiz.\n\nBunday holatga tushmaslik uchun joylashdan oldin uch narsani tekshiring: do‘stingizning ismi, sana va @username.\n\n## Sovg‘a va story vaqtini qanday moslaysiz?\n\nStory oldin chiqib, sovg‘a kechiksa, tabrik chala qoladi. Sovg‘a avval yetib borgani ma’qul.\n\nYarim tunda tabriklamoqchi bo‘lsangiz, [rejalashtirilgan sovg‘a](/rejalashtirilgan-sovga/) xizmatidan foydalaning. To‘lovni bugun qilasiz, sovg‘a esa belgilangan sana va daqiqada o‘zi yetib boradi. Narxga muddat ustamasi (0–12%) qo‘shiladi. Fikringiz o‘zgarsa, yetkazishdan oldin buyurtmani bekor qilib, pulni qaytarib olasiz.\n\nStory’ni o‘sha vaqtga telefonda tayyorlab qo‘yasiz. Story’ni oldindan rejalashtirib qo‘yish mumkinmi, bu maqolada tasdiqlanmagan, shuning uchun uni o‘zingiz joylaysiz.\n\nQimmat NFT sovg‘ani bir kunlik bayram uchun ko‘rsatmoqchi bo‘lsangiz, [NFT sovg‘a ijarasi](/nft-sovga-ijara/) ham bor: muddat 1 kundan boshlanadi.\n\n## Tanlov g‘olibiga sovg‘ani kanal story’sida e’lon qilsa bo‘ladimi?\n\nHa, agar kanal yoki guruh yetarlicha boost to‘plagan bo‘lsa. Bu imkoniyat [Stories e’lon qilingan blog postida](https://telegram.org/blog/stories) boost tizimi bilan birga taqdim etilgan. Qancha boost kerakligini kanal sozlamalarida ko‘ring.\n\nMisol: guruhingizdagi tanlov g‘olibiga gift yoki [Telegram Premium](/telegram-premium-sovga/) yuborasiz, natijani esa kanal story’sida e’lon qilasiz. Sovg‘a baribir g‘olibning @username’iga boradi, story faqat e’lon vazifasini bajaradi.\n\nKanal story’siga ham shu qoidalar tegishli: u telefondan yaratiladi va faqat joylangan qurilmada tahrirlanadi.",
+  "faq": [
+    {
+      "q": "Do‘stimga anonim sovg‘a yubordim. Story qo‘ysam, sovg‘a mendan ekani bilinib qoladimi?",
+      "a": "Story’ni o‘z profilingizdan joylasangiz, uni ko‘rganlar sovg‘a sizdan ekanini taxmin qilishi mumkin. Sirni saqlamoqchi bo‘lsangiz, story qo‘ymang yoki uni do‘stingiz ko‘rmaydigan ro‘yxatga qo‘ying."
+    },
+    {
+      "q": "Do‘stim sovg‘amni story’ga qo‘ymoqchi, lekin unda faqat kompyuter bor. Unga nima maslahat beraman?",
+      "a": "Rasmiy yo‘riqnomada story yaratish faqat iOS va Android ilovalari uchun berilgan. Do‘stingiz sovg‘a skrinshotini kompyuterda olib, story’ni telefonga ega bo‘lgan paytda joylashi mumkin."
+    },
+    {
+      "q": "Do‘stim men yuborgan NFT sovg‘ani story’ga qo‘ysa, menga xabar keladimi?",
+      "a": "Bunday bildirishnoma kelishi bu maqolada tasdiqlanmagan. Do‘stingiz story’ni sizga ko‘rinadigan qilib joylasa, uni boshqa story’lar qatorida ko‘rasiz."
+    },
+    {
+      "q": "Sovg‘a hali yetmadi, story esa hammaga ochiq turibdi. Kompyuterdan yashirsa bo‘ladimi?",
+      "a": "Ha, story faol bo‘lsa, Telegram uni kim ko‘rishini istalgan qurilmadan o‘zgartirishga ruxsat beradi. Do‘stingizni ro‘yxatdan chiqarib qo‘ying, sovg‘a yetgach yana ochasiz."
+    },
+    {
+      "q": "Story’ni oldindan qo‘yib qo‘ygandim, sovg‘a esa yetib bormadi. Nima qilaman?",
+      "a": "SovgaTG buyurtmasi yetkazilmasa, to‘langan pul bot balansiga to‘liq qaytadi va sovg‘ani qayta yuborishingiz mumkin. Savol bo‘lsa, @StarsPaymeeSupport’ga yozing, shu orada story’ni kim ko‘rishini toraytirib qo‘ying."
+    },
+    {
+      "q": "Kompyuterim bor, telefonim eski. Sovg‘ani kompyuterdan yuborib, story’siz tabriklasam bo‘ladimi?",
+      "a": "Ha, @StarsPaymee_bot Telegram Desktop’da ham ochiladi va sovg‘a do‘stingizning @username’iga ketadi. Tabrik so‘zlarini chatda yozsangiz kifoya, story shart emas."
+    }
+  ],
+  "keywords": [
+    "telegram desktop sovga story",
+    "telegram desktop story sovg'a ulashish",
+    "kompyuterdan sovg'a story qo'yish",
+    "telegram gift story ulashish",
+    "nft sovg'a story'ga qo'yish",
+    "telegram desktop canary story",
+    "tabrik story telegram",
+    "telegram desktop сторис подарок",
+    "поделиться подарком в сторис telegram",
+    "telegram desktop опубликовать историю",
+    "nft подарок в историю telegram"
+  ],
+  "related": [
+    "telegram-desktop-wallet-ichki-hamyon-sovga",
+    "telegram-beta-profil-balans-qr-kod-sovga",
+    "tugilgan-kunga-nft-sovga-tanlash",
+    "sovgani-profildan-ochirish-yuboruvchiga-nima"
+  ],
+  "sources": [
+    {
+      "url": "https://telegram.org/tour/stories",
+      "title": "Telegram Stories"
+    },
+    {
+      "url": "https://telegram.org/faq",
+      "title": "Telegram FAQ"
+    },
+    {
+      "url": "https://telegram.org/blog/stories",
+      "title": "Stories and 10 Years of Telegram"
+    }
+  ],
+  "intent": "Kompyuterda Telegram ishlatadigan va do'stiga sovg'a qilgan o'zbek foydalanuvchisi «telegram desktop sovga story» deb qidiradi. U Canary yangilanishidan keyin Desktop'dan tabrik story'si qo'yib, yuborgan yoki olgan gift va NFT sovg'asini story'da ulasha oladimi yoki buning uchun telefon kerakmi, bilmoqchi."
+}
