@@ -1,0 +1,73 @@
+{
+  "slug": "fragment-usdt-bilan-stars-sovga-qilish",
+  "date": "2026-11-27",
+  "reviewed": "2026-11-27",
+  "category": "premium-stars",
+  "title": "Fragment’da USDT bilan Stars sotib olib, do‘stga sovg‘a qilsa bo‘ladimi?",
+  "excerpt": "Ha: Fragment’da Stars xarid sahifasida USDT, jumladan USDT (TON) bilan to‘lab, Stars’ni do‘stingizning @username’iga olsa bo‘ladi. Kripto hamyon bo‘lmasa, SovgaTG’da so‘mda yuborasiz.",
+  "content": "## Fragment’da Stars’ni USDT bilan olsa bo‘ladimi?\n\nHa, olsa bo‘ladi. Fragment’ning [Stars xarid sahifasida](https://fragment.com/stars/buy) to‘lov usullari orasida USDT bor, USDT (TON) ham shu ro‘yxatda. USDT’dan tashqari TON va USDC ham ko‘rsatilgan.\n\nStars’ni faqat o‘zingizga emas, boshqalarga ham olsa bo‘ladi: sahifada balansni o‘zingizga, do‘st yoki hamkasblaringizga to‘ldirish mumkinligi ochiq yozilgan. Oluvchi «Choose recipient» maydonida tanlanadi.\n\nTelegram’ning [texnik hujjati](https://core.telegram.org/api/stars) ham Fragment’ni Stars sotib olish yo‘llaridan biri deb ataydi. Hujjatga ko‘ra, u yerda kattaroq xarid qilsa bo‘ladi. Shu sababli Fragment ko‘p Stars kerak bo‘lganda, masalan, bir nechta do‘stga yoki kanal giveaway’i uchun qulay.\n\n## Do‘stga Stars’ni Fragment orqali qanday sovg‘a qilasiz?\n\nAvval uchta narsani tayyorlab qo‘ying:\n\n- do‘stingizning aniq @username’i — eslab qolganingizni yozmang, uning profilidan nusxa oling yoki o‘zidan so‘rang;\n- ichida yetarli USDT bor kripto hamyon;\n- USDT hamyoningizda qaysi tarmoqda turgani.\n\nFragment’ga kirish va akkaunt ulash tartibini [alohida maqolada](/blog/fragment-verifikatsiyasiz-akkaunt-ulash/) tushuntirganmiz.\n\n1. Brauzerda [Fragment — Buy Telegram Stars](https://fragment.com/stars/buy) sahifasini oching. Manzilni qidiruvdagi reklamadan emas, o‘zingiz yozib kiring.\n2. «Choose recipient» maydoniga do‘stingizning @username’ini yozing. Chiqqan natija aynan o‘sha odam ekanini tekshiring.\n3. Tayyor paketni tanlang yoki kerakli miqdorni o‘zingiz yozing. Tayyor paketlar 50 Stars’dan 10 000 000 Stars’gacha.\n4. To‘lov usulida USDT’ni va hamyoningizdagi tarmoqni tanlang.\n5. Tarmoq komissiyasiga qarang. U o‘zgarib turadi: biz tekshirgan paytda sahifada 2,64 dollar ko‘rsatilgan edi.\n6. To‘lovni hamyoningizda tasdiqlang. Hamyonda USDT yetmasa, to‘lov o‘tmaydi.\n\nStars’ning USDT’dagi aniq narxi bu maqolada tasdiqlanmagan, chunki paket narxi qaysi valyutada ko‘rsatilishi tekshirilmagan. Yakuniy summani tasdiqlashdan oldin sahifada ko‘ring.\n\nSovg‘ani kutilmagan qilmoqchi bo‘lsangiz, username’ni to‘g‘ridan to‘g‘ri so‘ramang: uni do‘stingizning profilidan yoki umumiy guruhdagi xabaridan oling.\n\n## USDT’ning qaysi tarmog‘ini tanlash kerak?\n\nFragment’da USDT beshta tarmoqda ko‘rsatilgan. Qaysi birini tanlash hamyoningizga bog‘liq: USDT qaysi tarmoqda turgan bo‘lsa, sahifada ham o‘shani tanlaysiz.\n\n| Sahifadagi variant | Valyuta | Qachon tanlanadi |\n|---|---|---|\n| USDT TON | USDT | USDT’ingiz TON tarmog‘ida bo‘lsa |\n| USDT ETH | USDT | USDT ETH tarmog‘ida bo‘lsa |\n| USDT POL | USDT | USDT POL tarmog‘ida bo‘lsa |\n| USDT BSC | USDT | USDT BSC tarmog‘ida bo‘lsa |\n| USDT TRX | USDT | USDT TRX tarmog‘ida bo‘lsa |\n| TON | TON | Hamyonda USDT emas, TON bo‘lsa |\n| USDC ETH, USDC Base, USDC POL | USDC | Hamyonda USDC bo‘lsa |\n\nTarmoq mos kelmasa, to‘lovda muammo chiqishi mumkin. Tasdiqlashdan oldin hamyondagi tarmoq nomini sahifadagisi bilan solishtiring.\n\nKomissiya sahifada ko‘rsatiladi va o‘zgarib turadi. Qaysi tarmoq doim arzonroq ekanini aniq aytib bo‘lmaydi, shuning uchun to‘lov paytidagi raqamga qarang.\n\n> USDC bilan Premium sovg‘a qilish haqida alohida yozganmiz: [Fragment’da USDC bilan Premium sovg‘a](/blog/fragment-stablecoin-premium-stars-sovga/).\n\n## Kanalda Stars giveaway’ni USDT bilan o‘tkazsa bo‘ladimi?\n\nHa. Fragment’da [Prepay for a Stars Giveaway](https://fragment.com/stars/giveaway) sahifasi bor. Unda obunachilaringizga Stars tarqatadigan giveaway’ni oldindan to‘lab qo‘yasiz. Bu sahifada ham USDT o‘sha beshta tarmoqda ko‘rsatilgan, USDT TON ham bor.\n\nG‘oliblar sonini o‘zingiz tanlaysiz, boshida u 1 turadi. Har bir g‘olibga qancha Stars tushishi qanday hisoblanishi bu maqolada tasdiqlanmagan. Buni to‘lovdan oldin sahifadagi hisobdan ko‘ring.\n\nTelegram 2024-yil 6-sentyabrdagi [blog postida](https://telegram.org/blog/star-giveaways-iv-in-browser) giveaway’ni ilova ichidan boshlash yo‘lini ham tushuntirgan. Postga ko‘ra, giveaway oldindan to‘lanadi va to‘liq ochiq-oshkora o‘tadi.\n\n| Yo‘l | Qayerdan boshlanadi | Qachon qulay |\n|---|---|---|\n| Fragment sahifasi | fragment.com/stars/giveaway, kripto bilan oldindan to‘lov | USDT yoki TON’da to‘lamoqchi bo‘lsangiz |\n| Ilovadagi Boosts | Kanal: Channel Settings > Statistics > Boosts; guruh: Group Info > Statistics > Boosts | Ilovadan chiqmasdan boshlamoqchi bo‘lsangiz |\n| @PremiumBot | Telegram’ning o‘z boti | Katta giveaway’ni arzonroq o‘tkazmoqchi bo‘lsangiz |\n\nTelegram katta giveaway uchun @PremiumBot’ni taklif qiladi, chunki App Store va Google Play ilova ichidagi to‘lov hajmini cheklaydi. Fragment’da kattaroq xarid mumkinligini esa texnik hujjat aytadi.\n\nGiveaway’ni rejalashda avval byudjetni belgilang, keyin g‘oliblar sonini tanlang. Shartlarini kanalda oldindan e’lon qilsangiz, obunachilarda savol kamroq bo‘ladi.\n\n## Fragment orqali Stars sovg‘a qilishda qanday xatolar uchraydi?\n\n- **Username’dagi xato.** Bitta harf adashsa, Stars boshqa odamga ketadi. «Choose recipient» maydonida chiqqan natijani albatta tekshiring.\n- **Tarmoqni adashtirish.** Hamyondagi USDT tarmog‘i sahifada tanlangan tarmoq bilan bir xil bo‘lishi kerak.\n- **Komissiyani hisobga olmaslik.** Tarmoq komissiyasi Stars narxiga qo‘shiladi. Kichik paket olayotganda yakuniy summaga alohida e’tibor bering.\n- **Soxta sahifalar.** Faqat fragment.com manziliga o‘zingiz yozib kiring. Xabardagi havola orqali kirib, hamyon ulamang.\n- **«Arzon Stars» takliflari.** Bozordan ancha arzon Stars keyin muammo keltirishi mumkin: [arzon Premium va Stars xavfi](/blog/bag-arzon-premium-stars-dostga-sovga-xavfi/) va [refund sxemalari](/blog/stars-refund-sxemasi-sovga-bloklanishi/) haqida o‘qing.\n- **Seed-frazani berish.** Hech bir sahifa yoki «yordamchi» Stars sotib olish uchun hamyonning maxfiy so‘zlarini so‘ramasligi kerak.\n\n## Kripto hamyonsiz do‘stga Stars qanday sovg‘a qilinadi?\n\nHamyoningizda USDT bo‘lmasa, Stars’ni [SovgaTG botida](https://t.me/StarsPaymee_bot) so‘mda sovg‘a qilish mumkin. Faqat qabul qiluvchining @username’i kerak. Ro‘yxatdan o‘tish, parol yoki SMS kod so‘ralmaydi.\n\nTo‘lov Uzcard, Humo, Click, Payme, Paynet yoki bot balansi orqali qilinadi. Xalqaro karta, dollar hisobi yoki VPN kerak emas. Stars taxminan 10 soniyada yetadi. Narx tarif narxi va xizmat haqidan iborat, aniq summani botda tekshiring. Sovg‘a yetkazilmasa, to‘langan summa balansga to‘liq qaytariladi. Savol tug‘ilsa, [@StarsPaymeeSupport](https://t.me/StarsPaymeeSupport)ga yozing.\n\n| | Fragment (USDT) | SovgaTG (so‘m) |\n|---|---|---|\n| Nima kerak | Kripto hamyon va unda USDT | Faqat do‘stingizning @username’i |\n| To‘lov | USDT, TON yoki USDC | Uzcard, Humo, Click, Payme, Paynet, bot balansi |\n| Qo‘shimcha xarajat | Tarmoq komissiyasi | Xizmat haqi |\n| Qachon qulay | Katta xarid, kriptoda to‘lanadigan giveaway | So‘mda tez sovg‘a |\n\nTelegram sovg‘alari uchun hamyon qachon kerak bo‘lishini [bu maqolada](/blog/nft-sovga-uchun-ton-hamyon-kerakmi/) tushuntirganmiz. Stars o‘rniga obuna sovg‘a qilmoqchi bo‘lsangiz, [Telegram Premium sovg‘a](/telegram-premium-sovga/) sahifasiga qarang.\n\n## Kanallardagi Fragment yangiliklariga qanchalik ishonish mumkin?\n\nFragment’da USDT bilan to‘lov haqida Telegram kanallarida xabar tarqalgan. Lekin bu imkoniyat qachon ishga tushgani haqida rasmiy e’lon yoki sana bu maqolada tasdiqlanmagan.\n\nKanal posti rasmiy manba emas. Yangilikni telegram.org yoki fragment.com tasdiqlagandagina fakt deb hisoblang.\n\nTekshirish oson: [fragment.com/stars/buy](https://fragment.com/stars/buy) va [fragment.com/stars/giveaway](https://fragment.com/stars/giveaway) sahifalarini o‘zingiz ochib, to‘lov usullari ro‘yxatini ko‘ring. Kerakli variant ro‘yxatda bo‘lmasa, boshqa sahifalardagi «yangi funksiya» havolalariga ishonmang.\n\nQaysi valyutada to‘lamang, oluvchi baribir @username orqali tanlanadi. Ya’ni do‘stga Stars yuborish tartibi o‘zgarmaydi.",
+  "faq": [
+    {
+      "q": "Fragment’da kamida necha Stars olsa bo‘ladi?",
+      "a": "Eng kichik tayyor paket — 50 Stars, boshqa miqdorni qo‘lda yozish ham mumkin. Eng kam va eng ko‘p xarid bo‘yicha aniq qoida bu maqolada tasdiqlanmagan."
+    },
+    {
+      "q": "USDT’im TRC20 (TRX) tarmog‘ida bo‘lsa, Fragment’da to‘lasam bo‘ladimi?",
+      "a": "Ha, xarid sahifasida USDT TRX varianti bor. To‘lovda aynan shu tarmoqni tanlang, boshqa tarmoqdagi USDT variantini emas."
+    },
+    {
+      "q": "Fragment’da 1 Stars USDT’da qancha turadi?",
+      "a": "Buni aytolmaymiz, chunki paket narxi qaysi valyutada ko‘rsatilishi tekshirilmagan. Tarmoq komissiyasi bilan birga yakuniy summani to‘lovdan oldin sahifada ko‘ring."
+    },
+    {
+      "q": "USDT o‘rniga TON yoki USDC bilan to‘lasa bo‘ladimi?",
+      "a": "Ha, Stars xarid sahifasida TON ham, USDC ham bor. USDC uchta tarmoqda ko‘rsatilgan: ETH, Base va POL."
+    },
+    {
+      "q": "Kanal giveaway’ida har bir g‘olibga qancha Stars tushadi?",
+      "a": "Buning qanday hisoblanishi bu maqolada tasdiqlanmagan. G‘oliblar sonini tanlagach, sahifada chiqqan hisobni to‘lovdan oldin tekshiring."
+    },
+    {
+      "q": "USDT yo‘q: Stars’ni Click yoki Payme bilan sovg‘a qilsam bo‘ladimi?",
+      "a": "Ha, @StarsPaymee_bot orqali so‘mda Click, Payme, Uzcard, Humo yoki Paynet bilan to‘laysiz. Do‘stingizning @username’i yetadi, aniq narx botda chiqadi."
+    }
+  ],
+  "keywords": [
+    "Fragment USDT bilan Stars sotib olish",
+    "Fragment Stars USDT",
+    "Telegram Stars USDT bilan olish",
+    "do‘stga Stars sovg‘a qilish",
+    "Stars giveaway Fragment",
+    "Stars so‘mda sotib olish",
+    "купить Telegram Stars за USDT",
+    "Fragment купить звезды USDT",
+    "розыгрыш Stars Fragment",
+    "подарить Telegram Stars другу",
+    "USDT TON Fragment оплата"
+  ],
+  "related": [
+    "fragment-stablecoin-premium-stars-sovga",
+    "fragment-verifikatsiyasiz-akkaunt-ulash",
+    "nft-sovga-uchun-ton-hamyon-kerakmi",
+    "bag-arzon-premium-stars-dostga-sovga-xavfi"
+  ],
+  "sources": [
+    {
+      "url": "https://fragment.com/stars/buy",
+      "title": "Fragment — Buy Telegram Stars"
+    },
+    {
+      "url": "https://fragment.com/stars/giveaway",
+      "title": "Prepay for a Stars Giveaway"
+    },
+    {
+      "url": "https://core.telegram.org/api/stars",
+      "title": "Telegram Stars (API)"
+    },
+    {
+      "url": "https://telegram.org/blog/star-giveaways-iv-in-browser",
+      "title": "Star Giveaways and More"
+    }
+  ],
+  "intent": "Do'stiga Stars sovg'a qilmoqchi yoki kanalida Stars giveaway o'tkazmoqchi bo'lgan foydalanuvchi Fragment'da Stars'ni USDT bilan olish mumkinmi, deb «Fragment USDT Stars sotib olish» so'zi bilan qidiradi."
+}
