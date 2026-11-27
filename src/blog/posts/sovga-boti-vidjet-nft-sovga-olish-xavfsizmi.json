@@ -1,0 +1,74 @@
+{
+  "slug": "sovga-boti-vidjet-nft-sovga-olish-xavfsizmi",
+  "date": "2026-11-27",
+  "reviewed": "2026-11-27",
+  "category": "xavfsizlik",
+  "title": "Sovg‘a boti vidjeti xavfsizmi: gift yoki NFT olish uchun hamyon kerakmi?",
+  "excerpt": "Sovg‘a boti vidjetida sovg‘ani ko‘rib tanlash nisbatan xavfsiz: vidjet internetga chiqa olmaydi. Xavf to‘lov yoki hamyon imzosi so‘ralganda boshlanadi, do‘stga sovg‘a uchun esa hamyon kerak emas.",
+  "content": "## Sovg‘a botining vidjetida sovg‘a tanlash xavfsizmi?\n\nVidjetda sovg‘alarni ko‘rib chiqish va tanlash ancha cheklangan muhitda bo‘ladi. Xavf odatda keyinroq boshlanadi: vidjet to‘lov yoki hamyon imzosini so‘raganda.\n\nVidjet — xabar ichida chiziladigan kichik interaktiv blok. Telegram hujjatiga ko‘ra, u xabarning bir qismi va tarmoqqa chiqa olmaydi ([Telegram Widgets](https://core.telegram.org/bots/widgets)). Uning JavaScript kodi brauzer yoki WebView’da emas, QuickJS degan kichik dvigatelda ishlaydi. fetch, WebSocket va boshqa tarmoq API’lari esa xato qaytaradi.\n\nBiroq bu cheklovlar faqat vidjet ichidagi kodga tegishli. Chiroyli katalog, sovg‘a rasmlari va tugmalar botning halol ekanini isbotlamaydi. Asosan uch narsani tekshirasiz: bot kim, pulni qanday oladi va sizdan nimani so‘raydi. Bezakka qarab baho berish nega xato ekanini [jadvalli va slaydshouli xabarlar haqidagi maqolada](/blog/sovga-boti-rich-xabar-ishonsa-boladimi/) o‘qing.\n\n## Sovg‘a botlarida vidjet qayerdan paydo bo‘ldi?\n\nTelegram kanallarida tarqalgan bir postda botlar endi xabar ichida vidjet yuborishi aytilgan. Rasmiy hujjat buni tasdiqlaydi, lekin bu yerda faqat hujjatdagi gaplar keltirildi.\n\n- Bot API 10.4 2026-yil 9-noyabrda chiqqan, unda sendWidget metodi qo‘shilgan ([Bot API changelog](https://core.telegram.org/bots/api-changelog)).\n- Vidjetlar bosqichma-bosqich joriy qilinmoqda. Ishchi muhitda ular hozircha faqat shaxsiy chatlarga yuboriladi.\n- Tugmani bossangiz, vidjet botga so‘rov yuboradi, bot javob beradi va xabardagi vidjet ma’lumotini o‘zgartira oladi. Shuning uchun tanlovingiz yangi xabarsiz, shu blokning o‘zida aks etishi mumkin.\n- Bot umumiy vidjet ham yubora oladi. U bitta obyekt bo‘lib, unga istalgancha xabar bog‘lanadi, ommaviy ma’lumotini esa bot bir joydan o‘zgartiradi.\n\nSovg‘a qiluvchi uchun bundan bitta amaliy saboq chiqadi: kechqurun vidjetda ko‘rgan sovg‘angiz narxi ertalab boshqacha bo‘lib qolishi mumkin. Buning sababi umumiy vidjet bo‘lishi mumkin. Shuning uchun to‘lov tugmasini bosishdan oldin yakuniy summaga yana bir bor qarang.\n\n## Vidjet sovg‘a tanlashda qayergacha yetadi?\n\n| Vidjetning amali | Mumkinmi | Sovg‘a qiluvchi uchun ma’nosi |\n|---|---|---|\n| Botga so‘rov yuborish | Ha, faqat tugma bosilganda | Fonda o‘zicha hech narsa yubormaydi |\n| Bot javobi bilan ko‘rinishini yangilash | Ha | Tanlov va narx shu xabarning o‘zida o‘zgaradi |\n| Telegram ichki hamyoni orqali to‘lov yoki imzo so‘rash | Ha | Asosiy xavf aynan shu bosqichda |\n| Internetga chiqish | Yo‘q | Ma’lumotni o‘zi tashqariga jo‘nata olmaydi |\n| Tashqi rasm, shrift, skript yuklash yoki boshqa sahifaga o‘tish | Yo‘q | Sizni o‘zi saytga olib keta olmaydi |\n| copyMessage orqali nusxalanish | Yo‘q | «Vidjetni nusxalab yubordim» degan gapga ishonmang |\n\nVidjetning hajmi ham kichik: ko‘pi bilan 32 768 bayt HTML, server siqqandan keyin esa ko‘pi bilan 4 096 bayt. Bu to‘liq do‘kon emas, xabar ichidagi kichik interfeys.\n\nVidjet boshqa sahifaga o‘ta olmaydi. Demak, «vidjet» deb ko‘rsatilgan narsa sizni tashqi saytga olib ketib, karta raqamini so‘rasa, siz ehtimol xabardagi oddiy havolani bosgansiz. U yerda to‘lov ma’lumotlarini kiritmang.\n\n## Vidjet hamyon ulash yoki imzo so‘rasa, nima bo‘ladi?\n\nVidjet Telegram’ning ichki hamyoni orqali to‘lov yoki imzo so‘rashi mumkin. Bunda hamyon oynasi ochilib, unda bot, summalar va qabul qiluvchilar ko‘rsatiladi. Ishni siz tasdiqlaysiz.\n\nE’tibor berish kerak bo‘lgan uch narsa:\n\n- **Bot balansingizni ko‘rishi mumkin.** Hamyon chaqirilganda botga profilingizdagi TON hamyon kartasi, uning manzili va balansi beriladi. Kartani berish uchun sizdan alohida rozilik so‘ralishi rasmiy manbada tasdiqlanmagan: tasdiqlash faqat to‘lov va imzo oynasi uchun aytilgan.\n- **Hamyon o‘zi paydo bo‘lishi mumkin.** Hamyoni bo‘lmagan foydalanuvchiga o‘sha paytning o‘zida hamyon yaratiladi. Do‘stiga shunchaki sovg‘a tanlamoqchi bo‘lgan odam buni kutmagan bo‘ladi.\n- **Imzo botning halolligini bildirmaydi.** Imzo aynan shu botga bog‘langan domen uchun qo‘yiladi. U hamyon sizniki ekanini botga ko‘rsatadi, xolos.\n\nOynada rad etishni bossangiz, so‘rov REJECTED xatosi bilan tugaydi: siz rozi bo‘lmagan to‘lov ham, imzo ham o‘tmaydi. Ikkilansangiz, rad etgan ma’qul.\n\n## Do‘stga gift yoki NFT sovg‘a qilish uchun hamyon umuman kerakmi?\n\nYo‘q. Oddiy gift, kolleksion NFT gift, Premium va Stars do‘stingizning @username’i orqali yuboriladi. Hamyon faqat bitta holatda kerak bo‘ladi — bu haqda [NFT sovg‘a uchun TON hamyon kerakmi](/blog/nft-sovga-uchun-ton-hamyon-kerakmi/) maqolasida batafsil yozilgan.\n\n| Vaziyat | Hamyon kerakmi | Izoh |\n|---|---|---|\n| Oddiy gift yuborish | Yo‘q | @username yetadi, anonim yuborsa ham bo‘ladi |\n| Kolleksion NFT gift sotib olib yuborish | Yo‘q | [NFT giftni so‘mda olish](/nft-gift-sotib-olish/) mumkin |\n| NFT sovg‘ani ijaraga olish | Yo‘q | [Ijara](/nft-sovga-ijara/) 1 kundan boshlanadi |\n| Premium yoki Stars sovg‘a qilish | Yo‘q | [Premium](/telegram-premium-sovga/) 3, 6 yoki 12 oyga |\n| NFT’ni blokcheynga chiqarish | Ha | TON hamyon kerak bo‘ladi |\n\nSovgaTG’da faqat qabul qiluvchining @username’i so‘raladi: ro‘yxatdan o‘tish, parol va SMS kod kerak emas. To‘lov so‘mda qilinadi: Uzcard, Humo, Click, Payme, Paynet yoki bot balansi orqali.\n\nSovg‘a botining vidjeti hamyon ulashni majburiy qilib qo‘ysa, sababini so‘rang. So‘mda to‘lanadigan sovg‘a uchun hamyonning keragi yo‘q.\n\n## Vidjetda to‘lashdan oldin nimani tekshirasiz?\n\n1. Botning username’iga qarang: u «bot» bilan tugashi shart. Oxiri «ai», «app» yoki «agent» bo‘lsa, bu bot emas — [bunday akkauntlar haqida](/blog/bot-username-ai-app-sovga-boti-haqiqiymi/).\n2. Botni qayerdan topganingizni eslang: xizmat saytidagi havoladanmi yoki notanish odam tashlagan havoladanmi.\n3. Vidjetda tanlangan sovg‘ani, uning narxini va qabul qiluvchining @username’ini qayta tekshiring. Bitta harfdagi xato sovg‘ani boshqa odamga jo‘natib yuborishi mumkin.\n4. Hamyon oynasi ochilsa, undagi bot nomi, summa va manzil vidjetdagiga mos kelishini solishtiring. Summa kattaroq yoki manzil notanish bo‘lsa, rad eting.\n5. Chatda yozilgan TON manzilga ishonmang: uning egasi kimligini shu manzildan bilib bo‘lmaydi. Qarang: [chatdagi TON manzil kimniki](/blog/chatdagi-ton-manzil-egasini-tekshirish-sovga/).\n6. Hech bir bosqichda seed-ibora, parol yoki SMS kod kiritmang. Sovg‘a uchun ularning hech biri kerak emas.\n\n## Qaysi «sovg‘a vidjeti» holatlari aldov belgisi?\n\n- Hamyon oynasidagi summa yoki manzil vidjetda ko‘rsatilganidan boshqacha.\n- Guruh chatida «vidjet orqali sovg‘a oling» degan blok chiqqan. Ishchi muhitda vidjetlar hozircha faqat shaxsiy chatlarga yuboriladi, demak bu boshqa narsa bo‘lishi mumkin.\n- «Vidjet» sizni tashqi saytga o‘tkazib, karta raqami yoki kod so‘rayapti. Haqiqiy vidjet boshqa sahifaga o‘ta olmaydi.\n- Kimdir «bot vidjetini nusxalab yubordim, shu yerda to‘la» deyapti. Vidjetni copyMessage bilan nusxalab bo‘lmaydi.\n- Bot «balansingiz yetmayapti» deb, TON’ni boshqa manzilga o‘tkazishni so‘rayapti.\n- Sovg‘a tekin yoki g‘ayrioddiy arzon deb va’da qilinib, avval imzo talab qilinyapti.\n\nBunday holatda oynani yoping, hech narsani tasdiqlamang va botni bloklang.\n\n## Vidjet va hamyonsiz sovg‘ani qanday yuborasiz?\n\n1. [@StarsPaymee_bot](https://t.me/StarsPaymee_bot) botini oching.\n2. Sovg‘a turini tanlang: oddiy gift, kolleksion NFT gift, NFT ijarasi, Premium (3, 6 yoki 12 oy) yoki Stars.\n3. Do‘stingizning @username’ini kiriting. Xohlasangiz, anonim rejimni yoqing.\n4. Narxni botda tekshiring va so‘mda to‘lang.\n5. Gift, Premium va Stars taxminan 10 soniyada yetib boradi. Sovg‘a yetkazilmasa, to‘langan summa balansga to‘liq qaytariladi.\n\nTug‘ilgan kun ertaga yoki kelasi oyda bo‘lsa, [rejalashtirilgan sovg‘a](/rejalashtirilgan-sovga/) qulay. Bugun to‘laysiz, sovg‘a esa belgilangan sana va daqiqada o‘zi yetib boradi. Narxga 0–12% muddat ustamasi qo‘shiladi. Yetkazishdan oldin buyurtmani bekor qilib, pulni qaytarib olish mumkin. G‘oyalar uchun: [tug‘ilgan kunga sovg‘a](/tugilgan-kunga-sovga/).\n\nSavollar bo‘lsa, [@StarsPaymeeSupport](https://t.me/StarsPaymeeSupport) ga yozing. SovgaTG — mustaqil xizmat.",
+  "faq": [
+    {
+      "q": "Vidjetdagi sovg‘a rasmini bossam, hamyonimdan pul yechiladimi?",
+      "a": "Yo‘q, rasm yoki tugmani bosishning o‘zi pul yechmaydi. To‘lov va imzo faqat hamyon oynasi ochilib, siz uni tasdiqlaganingizdan keyin o‘tadi. Oyna kutilmaganda ochilsa, rad eting."
+    },
+    {
+      "q": "Sovg‘a boti vidjet orqali hamyonimdagi NFT sovg‘alarni ko‘ra oladimi?",
+      "a": "Rasmiy sahifada hamyon chaqirilganda botga profilingizdagi hamyon kartasi, uning manzili va balansi berilishi aytilgan. Bundan ortig‘ini bu maqolada tasdiqlay olmaymiz. Shuning uchun notanish botda hamyon tugmasini umuman bosmang."
+    },
+    {
+      "q": "Vidjet tugmasidan keyin menga Telegram’da hamyon ochildi. Endi do‘stga sovg‘a qilish uchun undan foydalanishim kerakmi?",
+      "a": "Shart emas. Hamyoni yo‘q foydalanuvchiga hamyon chaqirilgan paytda yaratiladi, ammo gift, NFT, Premium yoki Stars yuborish uchun u kerak emas. Bu hamyonga pul tushirishdan oldin botni yaxshilab tekshiring."
+    },
+    {
+      "q": "Do‘stlar guruhida hammaga sovg‘a vidjetini ko‘rsatib, birga tanlasak bo‘ladimi?",
+      "a": "Hozircha bunga ishonmang: ishchi muhitda vidjetlar faqat shaxsiy chatlarga yuboriladi va hammaga birdan ochilmayapti. Guruhda sovg‘ani oddiy xabar orqali kelishib oling, keyin botda o‘zingiz buyurtma bering."
+    },
+    {
+      "q": "Sovg‘a vidjetini do‘stimga nusxalab yuborib, sovg‘ani o‘zi tanlashini so‘rasam bo‘ladimi?",
+      "a": "Yo‘q: Telegram vidjetli xabarni copyMessage orqali nusxalashga yo‘l qo‘ymaydi. Do‘stingizdan nima xohlashini so‘rab, sovg‘ani uning @username’iga o‘zingiz yuborganingiz osonroq."
+    },
+    {
+      "q": "Sovg‘a boti to‘lov emas, faqat hamyon imzosini so‘rayapti. Bu nimani anglatadi?",
+      "a": "Imzo shu botga bog‘langan domen uchun qo‘yiladi va hamyon sizniki ekanini botga ko‘rsatadi. So‘mda sovg‘a olish uchun bunday imzo kerak emas: nima uchun so‘ralayotganini tushunmasangiz, rad eting."
+    },
+    {
+      "q": "SovgaTG boti ham vidjet orqali hamyon ulashni so‘raydimi?",
+      "a": "Yo‘q, SovgaTG’da sovg‘a uchun faqat oluvchining @username’i kerak. To‘lov so‘mda karta, Click, Payme, Paynet yoki bot balansidan qilinadi, parol va SMS kod so‘ralmaydi."
+    }
+  ],
+  "keywords": [
+    "sovga boti vidjet xavfsizmi",
+    "telegram bot vidjet hamyon ulash",
+    "vidjet orqali nft sovga olish",
+    "sovga uchun ton hamyon kerakmi",
+    "bot vidjet imzo sorasa",
+    "telegram sovga boti firibgarlik",
+    "nft gift username orqali yuborish",
+    "виджет бота подарок безопасно",
+    "бот виджет подключить кошелек",
+    "telegram виджет подпись TON",
+    "купить NFT подарок без кошелька",
+    "подарок telegram через бота мошенничество"
+  ],
+  "related": [
+    "sovga-boti-rich-xabar-ishonsa-boladimi",
+    "nft-sovga-uchun-ton-hamyon-kerakmi",
+    "bot-username-ai-app-sovga-boti-haqiqiymi",
+    "chatdagi-ton-manzil-egasini-tekshirish-sovga"
+  ],
+  "sources": [
+    {
+      "url": "https://core.telegram.org/bots/api-changelog",
+      "title": "Bot API changelog"
+    },
+    {
+      "url": "https://core.telegram.org/bots/widgets",
+      "title": "Telegram Widgets"
+    },
+    {
+      "url": "https://core.telegram.org/bots/api",
+      "title": "Telegram Bot API"
+    }
+  ],
+  "intent": "Do‘stiga gift yoki NFT sovg‘a olmoqchi bo‘lgan Telegram foydalanuvchisiga sovg‘a boti xabar ichida vidjet yuboradi. U «sovg‘a boti vidjet xavfsizmi» deb qidiradi va shu vidjet orqali sovg‘ani tanlash, to‘lash va hamyonni ulash xavfsizmi, buning uchun hamyon umuman kerakmi — shuni bilmoqchi."
+}
