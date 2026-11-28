@@ -1,0 +1,85 @@
+{
+  "slug": "sovga-uchun-telegram-stars-narxi-nimaga-bogliq",
+  "date": "2026-11-28",
+  "reviewed": "2026-11-28",
+  "category": "premium-stars",
+  "title": "Telegram Stars narxi nega har xil: sovg‘a narxini so‘mda qanday hisoblash",
+  "excerpt": "Stars narxi xarid yo‘liga bog‘liq: ilova ichida summani Apple yoki Google chiqaradi, Fragment’da kripto kursi ta’sir qiladi, vositachida xizmat haqi qo‘shiladi. So‘mdagi yakuniy summani solishtiring.",
+  "content": "Bir xil miqdordagi Stars turli joyda turlicha turadi. Sababi — yakuniy summani xarid yo‘li, to‘lov valyutasi va oradagi vositachi belgilaydi. Telegram Stars narxini istalgan vaqtda o‘zgartirish huquqini o‘zida qoldiradi, to‘lov provayderlari esa o‘z komissiyasi va valyuta kursini qo‘llashi mumkin. Bu [Telegram Stars foydalanish shartlari](https://telegram.org/tos/stars)da yozilgan.\n\nDo‘stingizga sovg‘a olayotgan bo‘lsangiz, «1 Star qancha turadi» emas, «sovg‘a menga so‘mda nechpulga tushadi» deb so‘rash foydaliroq. Pastda avval narx farqining sabablari, keyin so‘mda hisoblash tartibi berilgan.\n\n## Nega bir xil Stars turli joyda turlicha turadi?\n\nNarxga birdaniga bir nechta omil ta’sir qiladi:\n\n- **Narxni Telegram belgilaydi.** Shartlarga ko‘ra, Telegram narxni tez-tez o‘zgartirishni rejalashtirmaydi, lekin buni istalgan vaqtda qilishi mumkin.\n- **Provayder komissiyasi va kurs.** Kartangizdan boshqa valyutada yechilsa, bank yoki to‘lov provayderi o‘z kursi va komissiyasini qo‘shishi mumkin.\n- **Mahalliy soliq.** Ayrim mintaqalarda foydalanuvchidan mahalliy soliq olinishi mumkin.\n- **Do‘kon.** iPhone yoki Android’dagi ilova ichida xarid qilsangiz, hisob-kitobni Telegram bilan emas, Apple yoki Google bilan qilasiz. Shartlarda yozilishicha, bunday to‘lovlarni Telegram o‘zi qayta ishlamaydi. Ya’ni to‘lov oynasidagi yakuniy summani do‘kon chiqaradi.\n\nShuning uchun do‘stingizning telefonida bir narx, sizning telefoningizda boshqa narx chiqishi mumkin. App Store va Google Play komissiyasi necha foiz ekani va platformalar orasidagi aniq farq rasmiy manbalarda ko‘rsatilmagan. Shuning uchun bu yerda raqam keltirmaymiz.\n\n## Stars qayerdan sotib olinadi va har bir yo‘lning farqi nima?\n\nTelegram’ning rasmiy sahifalarida bir nechta xarid yo‘li tilga olinadi: iOS va Android ilovalari ichidagi xarid, @PremiumBot va Fragment. Ro‘yxatlar sahifadan sahifaga biroz farq qiladi, batafsil [Telegram blogi](https://telegram.org/blog/telegram-stars) va [API sahifasi](https://core.telegram.org/api/stars)da. SovgaTG bu ro‘yxatga kirmaydi: u Telegram’ga tegishli emas, so‘mda ishlaydigan mustaqil xizmat.\n\n| Xarid yo‘li | Qanday to‘lanadi | Sovg‘a qiluvchi nimani bilishi kerak |\n|---|---|---|\n| iOS ilovasi ichida | Apple orqali | Hisob-kitob do‘kon bilan bo‘ladi, yakuniy summa to‘lov oynasida chiqadi |\n| Android ilovasi ichida | Google orqali | Narxni Google Play to‘lov oynasida tekshiring |\n| @PremiumBot | Telegram blogida tilga olingan yo‘l | Qaysi qurilmada ishlashini botning o‘zida tekshiring |\n| [Fragment](https://fragment.com/stars) | GRAM, TON, USDT, USDC | Kripto hamyon kerak, narx real vaqtda o‘zgaradi |\n| SovgaTG | So‘mda: Uzcard, Humo, Click, Payme, Paynet yoki bot balansi | Faqat do‘stingizning @username’i kerak, xalqaro karta va VPN shart emas |\n\nFragment’da Stars’ni o‘zingizga ham, do‘stingizga ham olsa bo‘ladi. Miqdorni o‘zingiz yozasiz yoki tayyor paket tanlaysiz. API sahifasiga ko‘ra, Fragment katta hajmdagi xaridlarga ham imkon beradi. Sahifadagi narx raqamlarini bu yerga ko‘chirmadik: ularning valyutasi har doim ham yozilmaydi va qiymati o‘zgarib turadi. Kripto bilan qanday olishni [Fragment’da USDT bilan Stars sovg‘a qilish](/blog/fragment-usdt-bilan-stars-sovga-qilish/) maqolasida ko‘rsatganmiz.\n\n## Narxga yana nimalar ta’sir qiladi: valyuta, kurs, soliq va paket\n\nBir xil paketni ikki kishi olsa ham, hisobidan yechiladigan summa har xil bo‘lishi mumkin. Sabablari:\n\n- **Karta valyutasi.** Do‘kon narxni bir valyutada ko‘rsatib, hisobingizdan boshqa valyutada yechsa, bank kursi va komissiyasi qo‘shiladi.\n- **Kripto kursi.** Fragment’da GRAM, TON, USDT yoki USDC bilan to‘lasangiz, so‘mdagi haqiqiy narx xarid paytidagi kursga bog‘liq. Bugun bir summa chiqsa, ertaga boshqasi chiqishi mumkin. Bunga tarmoq to‘lovi ham qo‘shilishi mumkin — uni to‘lov oynasida ko‘ring.\n- **Soliq.** Ba’zi mintaqalarda narxga mahalliy soliq qo‘shiladi.\n- **Bazaviy narx.** API hujjatlariga ko‘ra, 1 000 Stars’ning dollardagi narxi alohida sozlamada saqlanadi. Uning qiymati hujjatda yozilmagan, shuning uchun bu yerda ham keltirilmaydi.\n- **Paket hajmi.** Fragment’da istalgan miqdorni yoki tayyor paketni olish mumkin. Katta paketda har bir Star arzonroq tushishi rasman tasdiqlanmagan.\n- **Vositachi haqi.** Vositachi servis o‘z xizmat haqini qo‘shadi. SovgaTG’da formula ochiq: sovg‘a qiymati + xizmat haqi. Aniq summani [@StarsPaymee_bot](https://t.me/StarsPaymee_bot)da tekshiring.\n\n## Xaridor to‘laydigan narx va ijodkor oladigan mukofot nega bir xil emas?\n\nBa’zan «ijodkorlar 1 Star uchun shuncha oladi, demak Stars aslida shuncha turadi» degan hisobni uchratasiz. Bu noto‘g‘ri: xaridor to‘laydigan narx bilan ijodkor mukofoti bir xil bo‘lishi shart emas.\n\n- [Ijodkorlar uchun shartlar](https://telegram.org/tos/content-creator-rewards)ga ko‘ra, ijodkor har bir Star uchun 0,013 AQSh dollariga teng mukofot olishi mumkin. Mukofot miqdori va yechib olish usulini Telegram o‘z ixtiyoricha belgilaydi.\n- Ulush holatga qarab farq qiladi. Pullik xabarlarda oluvchi to‘langan Stars’ning 85 foizini oladi. API sahifasiga ko‘ra, kanal egalari Stars’ning 100 foizini oladi va ularni mukofotga yoki reklamaga aylantira oladi.\n- Ijodkor mukofotlarini hozircha Fragment qayta ishlaydi. Stars balansidagi mukofotni yechish uchun 21 kun kutish kerak. Kontent uchun olingan Stars 3 yil amal qiladi.\n\nDemak, Stars’ning hamma joyda bir xil «haqiqiy narxi» yo‘q. Mukofot kursiga qarab xarid narxini taxmin qilmang.\n\nSovg‘a yetgandan keyin nima bo‘lishi ham to‘langan narxga bog‘liq emas. Do‘stingiz sovg‘ani profilida ko‘rsatib qo‘yishi yoki Stars’ga aylantirishi mumkin. Aylantirganda qancha Stars qaytishi rasmiy manbalarda ko‘rsatilmagan.\n\n## Sovg‘a narxini so‘mda qanday hisoblaysiz?\n\nTelegram’da sovg‘alar narxi Stars’da ko‘rsatiladi, siz esa so‘mda to‘laysiz. Hisoblash tartibi:\n\n1. Telegram ilovasida sovg‘alar ro‘yxatini oching va tanlagan sovg‘angizning Stars’dagi narxini ko‘ring.\n2. Nima yuborishni hal qiling: oddiy gift, kolleksion NFT, Premium (3, 6 yoki 12 oy) yoki Stars. Shartlarga ko‘ra, Stars bilan Telegram sovg‘alari va Premium sovg‘a obunalari olinadi.\n3. SovgaTG formulasini qo‘llang. Gift uchun: sovg‘a qiymati + xizmat haqi. Premium va Stars uchun: tarif narxi + xizmat haqi. Kolleksion NFT uchun: bozor narxi + xizmat haqi.\n4. O‘zingizda Stars bo‘lsa, ularni ishlating. Bot sovg‘ani sizning Stars balansingizdan yuboradi, siz faqat xizmat haqini to‘laysiz (1 000 so‘mdan). Yetkazish taxminan 1 daqiqa oladi. Bu xaridning Telegram reytingiga ta’siri haqida [alohida maqola](/blog/sovga-yuborish-telegram-reytingga-tasiri/) bor.\n5. Sovg‘ani ma’lum kunga rejalashtirsangiz, narxga muddat ustamasi (0–12%) qo‘shiladi. Sovg‘a yetkazilishidan oldin bekor qilsangiz, pul qaytariladi. Batafsil: [rejalashtirilgan sovg‘a](/rejalashtirilgan-sovga/).\n6. [@StarsPaymee_bot](https://t.me/StarsPaymee_bot)da so‘mdagi yakuniy summani ko‘ring. Uni boshqa yo‘lning yakuniy summasi bilan solishtiring: ilova ichidagi narx va karta kursi yoki kripto narxi va tarmoq to‘lovi.\n\n> Solishtirganda to‘lov oynasidagi narxni emas, hisobingizdan yechiladigan summani oling. Farq aynan kurs va komissiyalarda bo‘ladi.\n\nPremium sovg‘a qilish tartibini [Telegram Premium sovg‘a](/telegram-premium-sovga/) sahifasida, oddiy gift yuborishni esa [Telegram sovg‘a yuborish](/telegram-sovga-yuborish/) sahifasida topasiz.\n\n## Xariddan oldin nimalarni solishtirish va tekshirish kerak?\n\nTo‘lashdan oldin quyidagilarni tekshiring:\n\n- **So‘mdagi yakuniy summa.** Komissiya, kurs va ustamalar qo‘shilgandan keyingi narxni solishtiring.\n- **@username.** Bitta harf xato bo‘lsa, sovg‘a boshqa odamga ketadi. Username’ni do‘stingiz profilidan nusxalab oling.\n- **Qaytarish shartlari.** Telegram’da Stars xaridlari yakuniy, keraksiz xarid uchun pul qaytarilmaydi. SovgaTG’da sovg‘a yetkazilmasa, to‘langan summa balansga to‘liq qaytadi.\n- **«O‘zimga olib, keyin o‘tkazaman» rejasi.** Bu ishlamaydi. Shartlarga ko‘ra, shaxsiy balansdagi Stars’ni sotish, yechib olish yoki boshqaga o‘tkazish mumkin emas. Do‘stingizga yo gift yoki Premium yuborasiz, yo uning balansini to‘ldirasiz.\n- **Ortiqcha Stars.** Zaxira uchun ko‘p olib qo‘ymang. Akkaunt o‘chirilsa yoki unga kirish yo‘qolsa, qolgan Stars balansi kuyadi.\n- **To‘lov usuli.** Kartangiz yoki hamyoningiz tanlagan yo‘lda ishlashini oldindan bilib oling. SovgaTG Uzcard, Humo, Click, Payme, Paynet va bot balansini qabul qiladi.\n\n## «Arzon Stars» taklifiga ishonsa bo‘ladimi?\n\nBozordagidan ancha arzon narxni ko‘rsangiz, ehtiyot bo‘ling. Shaxsiy balansdagi Stars’ni sotish shartlarda taqiqlangan, shuning uchun bunday taklif qoidani chetlab o‘tadigan sxemadan chiqqan bo‘lishi mumkin.\n\nBunday xarid qanday tugashi mumkinligini alohida maqolalarda yozganmiz: [Bag orqali arzon Premium sovg‘a qilish xavflimi](/blog/bag-arzon-premium-stars-dostga-sovga-xavfi/) va [Arzon Stars yoki shubhali NFT bilan sovg‘a qilsam, u bloklanadimi](/blog/stars-refund-sxemasi-sovga-bloklanishi/).\n\nSotuvchi quyidagilardan birini qilsa, xariddan voz keching:\n\n- parol, SMS kod yoki akkauntingizga kirishni so‘rasa;\n- narxni yozma ko‘rsatmay, «avval to‘lang, keyin aytaman» desa;\n- shaxsiy kartaga o‘tkazma talab qilsa va buyurtma tafsilotini bermasa.\n\nSovgaTG faqat qabul qiluvchining @username’ini so‘raydi: ro‘yxatdan o‘tish, parol va SMS kod kerak emas. Buyurtma bo‘yicha savolingiz bo‘lsa, [@StarsPaymeeSupport](https://t.me/StarsPaymeeSupport)ga yozing.",
+  "faq": [
+    {
+      "q": "Stars nega iPhone’da Android’dagidan boshqacha narxda ko‘rinadi?",
+      "a": "Ilova ichida to‘lovni Apple yoki Google qabul qiladi va hisob-kitob ular bilan bo‘ladi, bunga kurs va soliq ham qo‘shilishi mumkin. Platformalar orasidagi aniq farq rasmiy manbalarda ko‘rsatilmagan."
+    },
+    {
+      "q": "Fragment’da Stars olish arzonroqmi?",
+      "a": "Rasmiy taqqoslash yo‘q. Fragment’da kripto bilan to‘lanadi, shuning uchun so‘mdagi narx kursga bog‘liq, buning ustiga kripto hamyon ham kerak bo‘ladi."
+    },
+    {
+      "q": "O‘zimga Stars olib, keyin do‘stimga o‘tkazsam bo‘ladimi?",
+      "a": "Yo‘q, shaxsiy balansdagi Stars’ni boshqa akkauntga o‘tkazib bo‘lmaydi. Do‘stingizga to‘g‘ridan-to‘g‘ri gift yoki Premium yuboring, yoki uning Stars balansini to‘ldiring."
+    },
+    {
+      "q": "Stars’ning so‘mdagi narxini qayerdan bilsam bo‘ladi?",
+      "a": "Sovg‘a yoki Stars’ning so‘mdagi yakuniy narxini @StarsPaymee_bot buyurtma paytida ko‘rsatadi. Ilova ichida xarid qilsangiz, aniq summani bank ko‘chirmasidan tekshiring."
+    },
+    {
+      "q": "Ko‘p Stars olsam, har biri arzonga tushadimi?",
+      "a": "Fragment’da tayyor paketlar bor va u katta xaridlarga ham mos, lekin katta paketda bitta Star arzonlashishi rasman tasdiqlanmagan. Faqat kerakli miqdorni oling."
+    },
+    {
+      "q": "Kanal egasi 1 Star uchun qancha oladi va bu xarid narxiga bog‘liqmi?",
+      "a": "Ijodkorlar shartlarida bitta Star uchun 0,013 dollarga teng mukofot ko‘rsatilgan, miqdorni esa Telegram belgilaydi. Bu xaridor to‘laydigan narx emas, shuning uchun undan xarid narxini hisoblab bo‘lmaydi."
+    },
+    {
+      "q": "Ortiqcha olingan Stars uchun pulni qaytarish mumkinmi?",
+      "a": "Telegram shartlariga ko‘ra, Stars xaridi yakuniy va keraksiz xarid uchun pul qaytarilmaydi. SovgaTG’da esa sovg‘a yetkazilmasa, summa balansga to‘liq qaytadi."
+    }
+  ],
+  "keywords": [
+    "telegram stars narxi",
+    "stars narxi so'mda",
+    "telegram stars qayerda arzon",
+    "sovg'a uchun stars sotib olish",
+    "telegram stars narxi nimaga bog'liq",
+    "stars so'mda sotib olish",
+    "цена telegram stars",
+    "сколько стоят звезды телеграм",
+    "telegram stars купить дешевле",
+    "звезды телеграм цена в сумах",
+    "почему stars дороже в приложении"
+  ],
+  "related": [
+    "bag-arzon-premium-stars-dostga-sovga-xavfi",
+    "stars-refund-sxemasi-sovga-bloklanishi",
+    "fragment-usdt-bilan-stars-sovga-qilish",
+    "sovga-yuborish-telegram-reytingga-tasiri"
+  ],
+  "sources": [
+    {
+      "url": "https://telegram.org/tos/stars",
+      "title": "Telegram Stars Terms of Service"
+    },
+    {
+      "url": "https://telegram.org/blog/telegram-stars",
+      "title": "Telegram Stars: Pay for Digital Goods and More"
+    },
+    {
+      "url": "https://core.telegram.org/api/stars",
+      "title": "Telegram Stars (API)"
+    },
+    {
+      "url": "https://fragment.com/stars",
+      "title": "Fragment – Telegram Stars"
+    },
+    {
+      "url": "https://fragment.com/stars/buy",
+      "title": "Fragment – Buy Stars"
+    },
+    {
+      "url": "https://telegram.org/tos/content-creator-rewards",
+      "title": "Terms of Service for Content Creators"
+    }
+  ],
+  "intent": "Do‘stiga sovg‘a olmoqchi bo‘lgan O‘zbekistondagi Telegram foydalanuvchisi «Stars narxi nega har joyda har xil», «sovg‘a uchun Stars qayerda arzon» deb qidirib, narx nimaga bog‘liqligini va sovg‘a narxini so‘mda qanday hisoblashni bilmoqchi."
+}
