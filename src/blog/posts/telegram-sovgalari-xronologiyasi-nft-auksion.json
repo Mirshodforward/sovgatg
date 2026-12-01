@@ -1,0 +1,73 @@
+{
+  "slug": "telegram-sovgalari-xronologiyasi-nft-auksion",
+  "date": "2026-12-01",
+  "reviewed": "2026-12-01",
+  "category": "yangiliklar",
+  "title": "Telegram sovg‘alari qachon chiqqan: gift va NFT sovg‘alar tarixi",
+  "excerpt": "Oddiy gift va kolleksion NFT sovg‘alarning aniq chiqish sanasi biz tekshirgan rasmiy manbalarda ko‘rsatilmagan. Sanani Telegram blogida tekshiring, sovg‘ani esa bugun @username orqali yuborasiz.",
+  "content": "## Telegram sovg‘alari qachon chiqqan va qaysi sanalar tasdiqlangan?\n\nOddiy gift, kolleksion NFT sovg‘a, ichki bozor va auksionlarning aniq chiqish kunini biz tekshirgan rasmiy manbalardan topa olmadik. Shu sababli bu maqolada ularning sanasi yozilmagan.\n\n[The Evolution of Telegram](https://telegram.org/evolution) sahifasida sovg‘a mavzusiga oid sanali yozuv faqat Premium’ni sovg‘a qilishga tegishli. U quyidagi jadvalning oxirgi qatorida.\n\nSanani faqat Telegram blogidagi yoki core.telegram.org’dagi e’londan olamiz. Telegram kanallarida tarqalgan «falon kuni chiqdi» degan gaplar beta-versiyaga yoki taxminga asoslangan bo‘lishi mumkin, ularni manbasiz takrorlamaymiz.\n\nXronologiyada bosqichlar ketma-ket berilgan: har biri sovg‘a qiluvchiga nima berganini bir-ikki gapda yozdik. Narxlar yozilmagan, aniq summani [@StarsPaymee_bot](https://t.me/StarsPaymee_bot) botida tekshiring.\n\n## Telegram sovg‘alari xronologiyasi bitta jadvalda\n\n| Bosqich | Sovg‘a qiluvchiga nima berdi | Sana | Qayerda tekshirish |\n|---|---|---|---|\n| Stars’ga sotiladigan sovg‘alar | Do‘st profiliga kichik raqamli sovg‘a yuborish | Rasmiy manbada aniq ko‘rsatilmagan | Telegram blogi |\n| Cheklangan (limited) sovg‘alar | Nusxasi tugaydigan, kamyob sovg‘alar | Rasmiy manbada aniq ko‘rsatilmagan | Telegram blogi |\n| Sovg‘ani Stars’ga aylantirish | Oluvchi sovg‘ani saqlash yoki almashtirishni tanlaydi | Rasmiy manbada aniq ko‘rsatilmagan | Telegram blogi, API hujjati |\n| Kolleksion sovg‘aga upgrade | Model, fon va belgi bilan noyob nusxa | Rasmiy manbada aniq ko‘rsatilmagan | Telegram blogi |\n| TON blokcheyniga NFT qilib chiqarish | Kolleksion sovg‘a Telegram’dan tashqarida ham NFT bo‘ladi | Rasmiy manbada aniq ko‘rsatilmagan | Telegram blogi, Fragment |\n| Qayta sotish va ichki bozor | Tayyor kolleksion nusxani sotib olish | Rasmiy manbada aniq ko‘rsatilmagan | Telegram blogi |\n| Profilda ko‘rsatish | Sovg‘a oluvchi profilida ko‘rinadi | Rasmiy manbada aniq ko‘rsatilmagan | Telegram blogi |\n| Izoh va yuboruvchi imzosi | Tabrik matni va ism sovg‘ada qolishi mumkin | Rasmiy manbada aniq ko‘rsatilmagan | Telegram blogi, API hujjati |\n| Takliflar, auksionlar, chat mavzulari, crafting | Kanallarda tilga olingan, bu maqolada tasdiqlanmagan | Rasmiy manbada aniq ko‘rsatilmagan | Telegram blogi |\n| Premium’ni sovg‘a sifatida yuborish | Do‘stga obuna sovg‘a qilish, keyinroq Stars bilan ham | 2022-yil 12-avgust; Stars bilan — 2025-yil 7-mart | [Evolution sahifasi](https://telegram.org/evolution) |\n\n> Jadvaldagi tartib mantiqiy ketma-ketlik bo‘lib, rasmiy xronologiya emas. Ba’zi bosqichlar bir vaqtda chiqqan bo‘lishi ham mumkin, lekin bu ham tasdiqlanmagan.\n\n## Oddiy gift bosqichi: sovg‘a qiluvchiga nima o‘zgardi?\n\nBu bosqichdan keyin tabrik stiker yoki matn bilan cheklanmay qoldi: Telegram ichida alohida «sovg‘a» paydo bo‘ldi.\n\n- **Stars’ga sotiladigan sovg‘alar.** Do‘stingizning profili orqali unga kichik raqamli sovg‘a yuborish mumkin bo‘ldi. Oluvchi uni profilida esdalik sifatida saqlaydi.\n- **Cheklangan sovg‘alar.** Ayrim sovg‘alarning nusxasi cheklangan bo‘ladi, tugagach ularni yuborib bo‘lmaydi. Unda nima qilish kerakligi [sotuvdan olingan sovg‘a](/blog/sotuvdan-olingan-sovgani-dostga-yuborish/) maqolasida yozilgan.\n- **Stars’ga aylantirish.** Oluvchi sovg‘ani saqlab qolishi yoki Stars’ga almashtirishi mumkin. Qancha Stars qaytishi va muddatini bu maqolada rasmiy manbadan tekshirmadik.\n- **Profilda ko‘rsatish.** Qabul qilingan sovg‘a oluvchining profilida chiqishi mumkin. Do‘stingiz uni yashirsa sizga xabar boradimi, bu [alohida maqolada](/blog/sovgani-profildan-ochirish-yuboruvchiga-nima/) ko‘rib chiqilgan.\n\n## Kolleksion NFT sovg‘alar qachondan bor va nima berdi?\n\nKolleksion sovg‘alarning chiqqan kuni rasmiy manbada aniq ko‘rsatilmagan, shuning uchun sana yozmaymiz.\n\nBu bosqichda oddiy gift’ni yaxshilash (upgrade) imkoni paydo bo‘ldi. Upgrade’dan keyin sovg‘a model, fon va belgi oladi, ya’ni har bir nusxa boshqasidan farq qiladi.\n\nKeyingi qadam — TON blokcheyni. Kolleksion sovg‘ani NFT’ga aylantirsa bo‘ladi, oddiy gift esa Telegram ichida qoladi. Ikkisining farqi [TON NFT va oddiy sovg‘a](/blog/ton-org-telegram-sovgalari-ton-nft-farqi/) maqolasida yozilgan.\n\nSovg‘a qiluvchi bilishi kerak bo‘lgan asosiy narsa: NFT sovg‘ani do‘stga yuborishda hamyon shart emas, uning @username’i yetadi. Hamyon qaysi holatda kerakligini [TON hamyon kerakmi](/blog/nft-sovga-uchun-ton-hamyon-kerakmi/) maqolasidan o‘qing.\n\nKanallarda «yangi kolleksiya chiqdi» degan xabarlar tez-tez chiqadi. Telegram blogi yoki Fragment tasdiqlamaguncha, ularni fakt deb hisoblamang.\n\n## Bozor, takliflar va auksionlar: NFT sovg‘ani olish yo‘llari qanday kengaydi?\n\nKolleksion sovg‘alarni qayta sotish ham mumkin bo‘ldi. Ya’ni sovg‘ani o‘zingiz upgrade qilishingiz shart emas, boshqa egasidan tayyor nusxani sotib olsangiz ham bo‘ladi. Bu bosqichning sanasi tasdiqlanmagan.\n\nTakliflar (offers) va auksionlar haqida kanallarda gaplar yuradi. Ular qachon chiqqani va qanday qoidalar bilan ishlashini biz tekshirgan rasmiy manbalardan topmadik.\n\nIchki bozor, tashqi marketpleys va vositachi xizmat [NFT sovg‘a marketpleysi](/blog/nft-sovga-marketpleysdan-olish-xavfsizmi/) maqolasida taqqoslangan.\n\nAmaliy maslahat: savdoda nusxani qo‘lga kiritish uchun vaqt kerak bo‘ladi, ba’zan hamyon ham so‘raladi. Tug‘ilgan kunga bir kun qolgan bo‘lsa, tayyor nusxani olib yuborgan osonroq.\n\n## Izoh, imzo va so‘nggi yangiliklar: yaqinda nima qo‘shildi?\n\nKolleksion sovg‘alarda izoh va yuboruvchi imzosi ham bor. Upgrade paytida tabrik matningiz va ismingiz sovg‘ada saqlanib qolishi mumkin. Ularni kim va qanday olib tashlashi [NFT sovg‘adagi izoh va imzo](/blog/nft-sovga-izohi-va-yuboruvchi-imzosi/) maqolasida yozilgan.\n\nChat mavzulari, crafting va 2025–2026-yillardagi boshqa sovg‘a yangiliklari bo‘yicha rasmiy iqtibos topmadik. Ularning sanasi va qoidalari rasmiy manbada aniq ko‘rsatilmagan.\n\n> Kanalda «yangi funksiya» deb e’lon qilingan narsa ilovangizda ko‘rinmasa, uni hali bor deb hisoblamang. Avval ilovani yangilang, keyin rasmiy blogni tekshiring. Funksiya beta-versiyada qolgan yoki umuman chiqmagan bo‘lishi mumkin.\n\n## Sovg‘a funksiyasi qachon chiqqanini o‘zingiz qanday tekshirasiz?\n\nBu bir necha daqiqa oladi, shunda kanaldagi skrinshotga tayanib qolmaysiz.\n\n1. [Telegram blogini](https://telegram.org/blog) oching va funksiya nomini qidiring: gift, collectible, auction. E’lon sanasi post boshida turadi.\n2. [The Evolution of Telegram](https://telegram.org/evolution) sahifasida yil bo‘yicha qisqa yozuvni toping. U ko‘pincha tegishli blog postiga olib boradi.\n3. Texnik tafsilot kerak bo‘lsa, [Telegram API’dagi sovg‘alar sahifasini](https://core.telegram.org/api/gifts) oching. Bu sahifa funksiya qanday ishlashini tushuntiradi, lekin sanani ko‘rsatmasligi mumkin.\n4. Masala NFT yoki TON bilan bog‘liq bo‘lsa, [Fragment](https://fragment.com) saytiga ham qarang.\n5. Sana topilmasa yoki manbalar bir-biriga to‘g‘ri kelmasa, uni tasdiqlanmagan deb hisoblang.\n\n> Evolution sahifasidagi sana blog postidagidan farq qilishi mumkin. Ikkalasini solishtiring.\n\n## Bugun sovg‘a bilan nima qilish mumkin?\n\nSanalar noaniq bo‘lsa ham, bugun ishlaydigan yo‘llar aniq. SovgaTG orqali:\n\n1. **Oddiy gift.** Do‘stingizning @username’iga, xohlasangiz anonim yuborasiz. Sovg‘a taxminan 10 soniyada yetadi, to‘lov so‘mda. Batafsil: [Telegram sovg‘a yuborish](/telegram-sovga-yuborish/).\n2. **O‘z akkauntingizdan sovg‘a.** Bot sovg‘ani sizning Stars balansingizdan yuboradi, taxminan 1 daqiqa ketadi.\n3. **Kolleksion NFT gift.** Sotib olasiz yoki 1 kundan boshlab ijaraga olasiz: [NFT gift sotib olish](/nft-gift-sotib-olish/), [NFT sovg‘a ijarasi](/nft-sovga-ijara/).\n4. **Rejalashtirilgan sovg‘a.** Bugun to‘laysiz, sovg‘a tug‘ilgan kunning o‘zida, belgilangan daqiqada yetadi. Narxga muddat ustamasi qo‘shiladi. Yetkazishdan oldin bekor qilsangiz, pul qaytadi: [rejalashtirilgan sovg‘a](/rejalashtirilgan-sovga/).\n5. **Premium yoki Stars.** Ular ham @username orqali yuboriladi: [Premium sovg‘a](/telegram-premium-sovga/).\n\nFaqat oluvchining @username’i kerak, parol va SMS kod so‘ralmaydi. To‘lovni Uzcard, Humo, Click, Payme, Paynet yoki bot balansi orqali qilasiz, xalqaro karta va VPN kerak emas. Sovg‘a yetkazilmasa, to‘langan summa balansga to‘liq qaytadi. Aniq narxni [@StarsPaymee_bot](https://t.me/StarsPaymee_bot) botida tekshiring. Savolingiz bo‘lsa, [@StarsPaymeeSupport](https://t.me/StarsPaymeeSupport) yordam xizmatiga yozing. SovgaTG — mustaqil xizmat, Telegram nomidan ish yuritmaydi.",
+  "faq": [
+    {
+      "q": "NFT sovg‘alar Telegram’da qaysi yildan beri bor?",
+      "a": "Kolleksion sovg‘alarning chiqqan yilini biz tekshirgan rasmiy manbalarda topmadik. Telegram blogida «collectible» so‘zini qidirib, e’lon sanasini o‘zingiz ko‘rishingiz mumkin."
+    },
+    {
+      "q": "Telegram’da sovg‘ani auksionda olsa bo‘ladimi, bu imkon qachon paydo bo‘lgan?",
+      "a": "Auksionlar haqida gaplar yuradi, lekin ularning sanasi va qoidalari rasmiy manbada aniq ko‘rsatilmagan. Tabrik shoshilinch bo‘lsa, savdoni kutib o‘tirmasdan tayyor kolleksion nusxani so‘mda olgan qulayroq."
+    },
+    {
+      "q": "Do‘stimga sovg‘a qilish uchun yangi funksiyalar chiqishini kutish kerakmi?",
+      "a": "Yo‘q. Gift, NFT sovg‘a, Premium va Stars hozir ham oluvchining @username’i orqali yuboriladi. Sovg‘a aniq bir kunda yetishini istasangiz, rejalashtirilgan sovg‘ani tanlang."
+    },
+    {
+      "q": "Eski oddiy gift’ni hozir kolleksion sovg‘aga aylantirsa bo‘ladimi?",
+      "a": "Sovg‘ani ilovada ochganingizda upgrade tugmasi chiqsa, bo‘ladi. Har qanday eski gift uchun bu imkon borligi rasmiy manbada tasdiqlanmagan, shuning uchun har bir sovg‘ani ilovada alohida tekshiring."
+    },
+    {
+      "q": "Kanalda e’lon qilingan sovg‘a funksiyasi ilovamda yo‘q — nega?",
+      "a": "Funksiya hali beta-versiyada bo‘lishi yoki umuman chiqmagan bo‘lishi mumkin. Telegram’ni yangilang. Rasmiy blogda e’lon bo‘lmasa, kanaldagi xabarga tayanmang."
+    },
+    {
+      "q": "Telegram sovg‘alari tarixini qayerdan rasmiy tekshiraman?",
+      "a": "telegram.org saytidagi blogdan va Evolution sahifasidan. Texnik tafsilotlar core.telegram.org’da, NFT bilan bog‘liq masalalar esa Fragment’da."
+    }
+  ],
+  "keywords": [
+    "telegram sovg‘alari qachon chiqqan",
+    "telegram gift qachon chiqdi",
+    "nft sovg‘alar qachondan bor",
+    "telegram sovg‘alari tarixi",
+    "telegram sovg‘alariga nima qo‘shildi",
+    "telegram nft gift auksion",
+    "когда появились подарки в телеграм",
+    "история подарков telegram",
+    "nft подарки телеграм когда появились",
+    "аукцион подарков telegram",
+    "новое в подарках телеграм 2026"
+  ],
+  "related": [
+    "ton-org-telegram-sovgalari-ton-nft-farqi",
+    "nft-sovga-izohi-va-yuboruvchi-imzosi",
+    "nft-sovga-marketpleysdan-olish-xavfsizmi",
+    "nft-sovga-uchun-ton-hamyon-kerakmi"
+  ],
+  "sources": [
+    {
+      "url": "https://telegram.org/blog/700-million-and-premium",
+      "title": "Telegram blogi: 700 Million Users and Telegram Premium"
+    },
+    {
+      "url": "https://telegram.org/faq_premium",
+      "title": "Telegram Premium FAQ"
+    },
+    {
+      "url": "https://core.telegram.org/api/premium",
+      "title": "Telegram Premium (API)"
+    },
+    {
+      "url": "https://telegram.org/evolution",
+      "title": "The Evolution of Telegram"
+    }
+  ],
+  "intent": "Kimgadir sovg‘a qilmoqchi bo‘lgan Telegram foydalanuvchisi sovg‘alar qachon chiqqanini, NFT sovg‘alar qachondan borligini va yaqinda nima qo‘shilganini bilish uchun «Telegram sovg‘alari qachon chiqqan» deb qidiradi."
+}
