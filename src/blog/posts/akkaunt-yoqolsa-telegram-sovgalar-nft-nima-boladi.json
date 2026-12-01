@@ -1,0 +1,74 @@
+{
+  "slug": "akkaunt-yoqolsa-telegram-sovgalar-nft-nima-boladi",
+  "date": "2026-12-01",
+  "reviewed": "2026-12-01",
+  "category": "xavfsizlik",
+  "title": "Telegram akkaunt yo‘qolsa sovg‘alar va NFT nima bo‘ladi: qaytarish, himoya",
+  "excerpt": "Sovg‘alar telefonda emas, Telegram akkauntida saqlanadi: boshqa qurilmadan kirsangiz, joyida turadi. Akkauntni saqlab qolish uchun 2FA va tiklash emailini oldindan yoqing.",
+  "content": "## Telefon yo‘qolsa, sovg‘alar ham yo‘qoladimi?\n\nYo‘q. Telegram sovg‘alari telefon xotirasida emas, akkauntingizda turadi. Olingan sovg‘a profilingizning «Gifts» bo‘limida ko‘rinadi va akkauntga qaysi qurilmadan kirsangiz ham o‘sha yerda bo‘ladi ([Telegram FAQ](https://telegram.org/faq), [Telegram Gifts](https://core.telegram.org/api/gifts)). Kolleksion (NFT) sovg‘alar ham shunday.\n\nAkkaunt esa telefon raqamiga bog‘langan. Telegram FAQ’da bu qisqa aytilgan: raqam kimda bo‘lsa, akkaunt ham o‘shanda. Demak, telefonni yo‘qotishning o‘zi xavfli emas. Raqamdan yoki akkauntning o‘zidan ajralib qolish xavfli.\n\nVaziyatingiz qaysi biriga o‘xshashini toping: telefon yo‘qolgan, SIM-karta yo‘qolgan, akkaunt o‘g‘irlangan yoki o‘chirilgan. Stars balansi bilan nima bo‘lishi rasmiy manbada aniq ko‘rsatilmagan, shuning uchun bu maqola faqat sovg‘a va NFT haqida.\n\n## Telefon yo‘qoldi: boshqa qurilmada qanday qayta kirasiz?\n\nBu eng yengil holat. Raqam va parol o‘zingizda bo‘lsa, sovg‘alarga hech narsa bo‘lmaydi.\n\n1. Boshqa telefon yoki kompyuterda Telegram’ni oching va raqamingizni kiriting.\n2. Kirish kodini kuting. Kod SMS orqali yoki Telegram orqali kelishi mumkin. Telegram orqali kelsa, boshqa qurilmadagi ochiq sessiyada, «Telegram» xizmat chatida chiqadi.\n3. Ikki bosqichli tasdiqlash (2FA) yoqilgan bo‘lsa, bulutli parolni kiriting. Passkey o‘rnatgan bo‘lsangiz, SMS kodsiz kirasiz: qurilmaning PIN kodi, barmoq izi yoki yuz skaneri yetadi.\n4. Kirgach, Settings > Devices (yoki Privacy & Security > Active Sessions) bo‘limini oching va yo‘qolgan telefondagi sessiyani yakunlang.\n5. Profil > Gifts bo‘limida sovg‘alar, jumladan kolleksionlari ham joyida ekanini tekshiring.\n\nParol qo‘yilgan bo‘lsa, sessiya yakunlangach telefonni topib olgan odam qayta kira olmaydi, chunki u parolni bilmaydi. 4-qadamni kechiktirmang: telefon qulfsiz qolgan bo‘lsa, eski sessiyada sovg‘alaringiz ochiq turadi.\n\n## SIM-karta yo‘qolsa yoki raqam bloklansa nima qilasiz?\n\nBu holatda muammo telefonda emas, raqamda. Telegram ogohlantiradi: bog‘langan raqamga kirish yo‘qolsa, akkauntdan ham ajralib qolish xavfi bor.\n\nBiror qurilmada, masalan kompyuterda, sessiya ochiq qolgan bo‘lsa, akkaunt hali qo‘lingizda. Kirish kodi ham o‘sha sessiyadagi «Telegram» chatiga kelishi mumkin. Shu imkoniyatdan foydalaning:\n\n- notanish sessiyalarni yakunlang;\n- 2FA paroli va tiklash emaili borligini tekshiring;\n- sovg‘alar ro‘yxatini ko‘zdan kechiring.\n\nSIM-kartani qayta tiklash bo‘yicha Telegram’ning rasmiy yo‘riqnomasi topilmadi, bu mobil operatorning ishi. Tartib va muddatni operatoringizdan so‘rang.\n\nRaqamni butunlay almashtirmoqchi bo‘lsangiz, buni Telegram ichida qiling: raqam o‘zgartirilganda barcha ma’lumotlar saqlanib qoladi. Eski raqamni sotishdan oldin nima qilish kerakligi [alohida maqolada](/blog/raqam-sotishdan-oldin-telegram-akkaunt/) yozilgan.\n\n## Akkaunt o‘g‘irlansa, kolleksion sovg‘alarga nima bo‘ladi?\n\nBu holatda tezlik muhim, chunki akkauntga kirib olgan odam sovg‘alarni ham boshqara oladi:\n\n- kolleksion sovg‘ani boshqa foydalanuvchiga o‘tkazishi mumkin, ba’zi hollarda Stars to‘lamasdan ham ([Telegram Gifts](https://core.telegram.org/api/gifts));\n- uni TON blokcheyn orqali yuborishi yoki auksionga qo‘yishi mumkin ([Telegram blogi](https://telegram.org/blog/wear-gifts-blockchain-and-more));\n- oddiy sovg‘ani Stars’ga aylantirishi mumkin, bunda sovg‘a butunlay yo‘q bo‘ladi.\n\nBegona kirganini sezgan zahotiyoq:\n\n1. Qo‘lingizda qolgan ochiq sessiyadan Settings > Devices bo‘limiga kiring va notanish sessiyalarning hammasini yakunlang.\n2. 2FA parolni o‘rnating yoki almashtiring: Settings > Privacy and Security > 2-Step Verification.\n3. Tiklash emailini qo‘shing yoki to‘g‘ri yozilganini tekshiring.\n4. Gifts bo‘limida kolleksion sovg‘alar joyida ekanini ko‘ring.\n5. Kod yoki parol so‘ragan har qanday xabarga javob bermang.\n\nParolni tiklashni faqat akkauntga kirilgan sessiyadan so‘rash mumkin. Tiklash emaili bo‘lmasa, serverda 7 kunlik taymer ishga tushadi va shu vaqt ichida jarayonni bekor qilsa bo‘ladi ([2FA hujjati](https://core.telegram.org/api/srp)). Sessiyalarni kuzatib tursangiz, begonaning parolni almashtirishga urinishini vaqtida to‘xtatasiz.\n\nTelegram qo‘llab-quvvatlash xizmatiga murojaat qilish tartibi va boshqa akkauntga o‘tib ketgan sovg‘ani qaytarish yo‘li biz tekshirgan rasmiy manbalarda ko‘rsatilmagan. Shuning uchun asosiy e’tiborni oldindan himoyaga qarating.\n\n## Akkaunt o‘chirilsa yoki o‘zi o‘chsa, sovg‘alar qaytadimi?\n\nAkkaunt o‘chirilganda barcha xabarlar, guruhlar va kontaktlar tizimdan o‘chiriladi, bu amalni ortga qaytarib bo‘lmaydi. Qayta ro‘yxatdan o‘tsangiz, yangi foydalanuvchi bo‘lib ko‘rinasiz: tarix, kontaktlar va guruhlar qaytmaydi.\n\nTelegram ichida qolgan sovg‘alar bilan aniq nima bo‘lishi rasmiy manbada alohida yozilmagan. Ularni qaytarib olishga tayanmang.\n\nAkkaunt o‘z-o‘zidan ham o‘chishi mumkin: kamida 18 oy onlayn bo‘lmasangiz, u o‘chiriladi. 18 oy standart muddat, uni Settings’da o‘zgartirsa bo‘ladi. Boshqa qanday muddatlar borligi FAQ’da sanab o‘tilmagan, ularni ilovaning o‘zida ko‘ring.\n\nBitta istisno bor: blokcheynga chiqarilgan sovg‘a. Telegram blogi va FAQ’ga ko‘ra, akkauntga kirish yo‘qolsa yoki u o‘chirilsa ham, bunday sovg‘a egasida qoladi.\n\n| Holat | Sovg‘a va NFT bilan nima bo‘ladi | Nima qilasiz |\n|---|---|---|\n| Telefon yo‘qolgan | Akkauntda joyida turadi | Boshqa qurilmadan kiring, eski sessiyani yakunlang |\n| SIM-karta yo‘qolgan | Ochiq sessiya bor ekan, joyida; raqamsiz akkaunt xavf ostida | Ochiq sessiyadan himoyani kuchaytiring, SIMni operatorda tiklang |\n| Akkaunt o‘g‘irlangan | Kolleksion sovg‘a boshqa akkauntga o‘tkazilishi, oddiysi Stars’ga aylantirilishi mumkin | Sessiyalarni yakunlang, 2FA va tiklash emailini qo‘ying |\n| Akkaunt o‘chirilgan | Telegram ichidagilarni qaytarishga tayanmang | O‘chirish ortga qaytmaydi, oldindan himoyalang |\n| Sovg‘a blokcheynda | TON hamyonda, egasida qoladi | Hamyon kalitlarini ishonchli saqlang |\n\n## Sovg‘alarni oldindan qanday himoyalaysiz?\n\nBu sozlamalarni bir marta qilib qo‘ysangiz, yuqoridagi holatlarning ko‘pida akkaunt va sovg‘alar qo‘lingizda qoladi.\n\n- **2FA bulutli paroli.** Settings > Privacy and Security > 2-Step Verification. Parolni boshqa servislarda ishlatmang.\n- **Tiklash emaili.** Parolni unutsangiz, kirishni qaytarishga yordam beradi. Usiz tiklash 7 kunlik taymer bilan ishlaydi va faqat ochiq sessiyadan so‘raladi.\n- **Passkey.** SMS kodsiz, qurilma PIN kodi, barmoq izi yoki yuz bilan kirish. SMS kelmay qolgan holatda ham kirish yo‘li bo‘lib xizmat qilishi mumkin.\n- **Faol sessiyalar.** Settings > Devices bo‘limini vaqti-vaqti bilan ochib, tanimagan qurilmani yakunlang.\n- **Kirish kodlari.** Ular «Telegram» xizmat chatiga keladi. Telegram FAQ’ga ko‘ra, kodni hech kimga, jumladan boshqa servis va ilovalarga ham bermaslik kerak.\n- **Faolsizlik muddati.** Uni o‘zingizga mos qilib qo‘ying, shunda uzoq kirmay qolsangiz ham akkaunt sovg‘alari bilan birga o‘chib ketmaydi.\n\nAkkaunt ko‘pincha begona havola yoki xabar orqali qo‘ldan ketadi. «Sizga sovg‘a keldi» deb kod so‘raydigan sahifalar haqida [soxta sovg‘a havolasi bo‘yicha maqolada](/blog/soxta-sovga-havolasi-akkaunt-cheklovi/) yozganmiz. Notanish odamdan kelgan stiker yoki sovg‘a qanchalik xavfli ekanini [bu yerda](/blog/notanish-stiker-va-sovga-xavfsizmi/) o‘qing.\n\n## Qimmat NFT sovg‘ani TON hamyonga chiqarish kerakmi?\n\nBu qimmat kolleksion sovg‘alar uchun qo‘shimcha himoya, lekin majburiy emas. Hujjatlarga ko‘ra, blokcheyndagi sovg‘aga egalik TON hamyonda qoladi. Shu sababli Telegram akkauntiga kirish yo‘qolsa yoki u o‘chirilsa ham, sovg‘a ustidan nazorat sizda qoladi.\n\nQanday qilinadi:\n\n1. My Profile > Gifts bo‘limini oching va kolleksion sovg‘ani tanlang.\n2. Transfer > Send via Blockchain tugmasini bosing.\n3. Joriy 2FA parolingizni kiriting, usiz chiqarib bo‘lmaydi.\n4. Sovg‘ani Fragment’ga import qilish havolasi beriladi, shu orqali uni hamyonga o‘tkazasiz.\n\nAPI hujjatiga ko‘ra, sovg‘ani blokcheynga faqat ko‘rsatilgan sanadan boshlab chiqarish mumkin. Bundan bir xulosa chiqadi: akkaunt o‘g‘irlangandan keyin sovg‘ani shoshilinch chiqara olmasligingiz mumkin. Qimmat sovg‘ani himoyalashni oldindan, xotirjam paytda qilgan ma’qul.\n\nAkkaunt Fragment’ga ulangan bo‘lsa, blokcheyndagi sovg‘a profilingizda ko‘rinib turaveradi. Hamyondagi sovg‘ani tashqi servislarga ham ulash mumkin bo‘ladi.\n\n| | Telegram ichida | TON hamyonda |\n|---|---|---|\n| Nazorat kimda | Telegram akkauntida | Hamyon egasida |\n| Akkaunt o‘chsa | Qaytishiga tayanib bo‘lmaydi | Sovg‘a egasida qoladi |\n| Nima himoya qiladi | 2FA, tiklash emaili, sessiyalar nazorati | Hamyon kalitlari |\n| Asosiy xavf | Akkaunt o‘g‘irlanishi | Kalitni yo‘qotish yoki begonaga berish |\n\nHamyonda hamma narsa kalitga bog‘liq: kalitni yo‘qotsangiz yoki kimgadir bersangiz, Telegram akkauntidagi parol yordam bermaydi. Do‘stga sovg‘a yuborish uchun hamyon umuman shart emas, bu haqda [NFT sovg‘a va TON hamyon](/blog/nft-sovga-uchun-ton-hamyon-kerakmi/) maqolasida yozganmiz. +888 raqamli akkaunt egalari uchun alohida tavsiyalar [bu maqolada](/blog/888-akkaunt-nft-sovgalarni-himoya-qilish/).\n\n## «Sovg‘angizni tiklab beramiz» degan xabarga ishonsa bo‘ladimi?\n\nYo‘q. O‘chirilgan akkauntni tiklab bo‘lmaydi, boshqa akkauntga o‘tkazilgan sovg‘ani qaytarishning rasmiy tartibi esa topilmadi. Bunday va’da bergan odam o‘zi bera olmaydigan narsani taklif qilyapti.\n\nBunday «yordamchi» odatda kirish kodi, 2FA parol yoki «tiklash uchun» oldindan to‘lov so‘raydi. Kod esa hech kimga berilmaydi. Telegram’ning aynan shu aldov turi haqida alohida ogohlantirishi topilmadi, lekin bunday talabni xavf belgisi deb biling.\n\n> Begona odam kod, parol yoki pul so‘rasa, suhbatni to‘xtating va o‘z sessiyalaringizni tekshiring.\n\nYo‘qolgan sovg‘a o‘rniga yangisini olish mumkin: do‘stingiz sizga yuboradi yoki siz do‘stingizga yuborasiz. SovgaTG botida ([@StarsPaymee_bot](https://t.me/StarsPaymee_bot)) oddiy gift yoki [kolleksion NFT sovg‘a](/nft-gift-sotib-olish/) so‘mda, faqat @username bilan yuboriladi, parol va SMS kod so‘ralmaydi. Narxni botda tekshiring. Buyurtma yetkazilmasa, to‘langan summa balansga to‘liq qaytadi. Savollar bo‘lsa, [@StarsPaymeeSupport](https://t.me/StarsPaymeeSupport)ga yozing.\n\nYuborishdan oldin do‘stingiz akkauntiga qayta kira olganiga va @username’i o‘zgarmaganiga ishonch hosil qiling.",
+  "faq": [
+    {
+      "q": "Yangi telefonga Telegram o‘rnatsam, sovg‘alarim qaytadimi?",
+      "a": "Ha, sovg‘alar akkauntga bog‘langan, qurilmaga emas. Shu raqam bilan kirsangiz, ular profilingizda turgan bo‘ladi. Kirgach, eski telefondagi sessiyani yakunlang."
+    },
+    {
+      "q": "2FA parolni unutsam va tiklash emaili bo‘lmasa, sovg‘alarim yo‘qoladimi?",
+      "a": "Boshqa qurilmada akkauntingiz ochiq bo‘lsa, o‘sha yerdan parolni tiklashni so‘raysiz va bu 7 kun davom etadi. Ochiq qurilma bo‘lmasa, faqat akkauntni o‘chirish qoladi, bu esa ortga qaytmaydi. Shuning uchun tiklash emailini hozirdan qo‘ying."
+    },
+    {
+      "q": "Akkauntni o‘chirib, xuddi shu raqam bilan qayta ochsam, sovg‘alar qaytadimi?",
+      "a": "Bunga tayanmang: Telegram sizni yangi foydalanuvchi deb ko‘radi. Sovg‘alar qaytishi rasman tasdiqlanmagan, faqat oldindan TON hamyonga chiqarilgan sovg‘a sizda qoladi."
+    },
+    {
+      "q": "O‘g‘ri NFT sovg‘amni boshqa akkauntga o‘tkazgan bo‘lsa, uni qaytarsa bo‘ladimi?",
+      "a": "Biz tekshirgan rasmiy manbalarda bunday tartib topilmadi. Avval akkauntni o‘zingizga qaytarib, himoyalang, «qaytarib beramiz» deb kod yoki pul so‘raganlarga ishonmang."
+    },
+    {
+      "q": "Faolsiz akkaunt o‘chirilish muddatini qayerda o‘zgartiraman?",
+      "a": "Telegram Settings’ida. Standart muddat 18 oy, boshqa variantlarni ilovaning o‘zida ko‘rasiz."
+    },
+    {
+      "q": "Blokcheynga chiqarilgan NFT sovg‘a Telegram profilimda ko‘rinib turadimi?",
+      "a": "Ha, akkauntingiz Fragment’ga ulangan bo‘lsa, ko‘rinadi. Endi unga egalik TON hamyonda, shuning uchun uni hamyon kalitlari himoya qiladi."
+    }
+  ],
+  "keywords": [
+    "telegram akkaunt yo'qolsa sovg'alar",
+    "telefon yo'qolsa telegram sovg'alar",
+    "telegram akkaunt o'g'irlandi nft sovg'a",
+    "telegram sovg'alarni qaytarish",
+    "telegram 2fa parol sovg'a himoya",
+    "nft sovg'ani ton hamyonga chiqarish",
+    "telegram akkaunt o'chirilsa sovg'alar",
+    "потерял телеграм аккаунт подарки",
+    "взломали телеграм NFT подарок",
+    "что будет с подарками если удалить аккаунт телеграм",
+    "как защитить подарки в телеграм",
+    "вывести подарок телеграм в TON кошелек"
+  ],
+  "related": [
+    "888-akkaunt-nft-sovgalarni-himoya-qilish",
+    "nft-sovga-uchun-ton-hamyon-kerakmi",
+    "soxta-sovga-havolasi-akkaunt-cheklovi",
+    "notanish-stiker-va-sovga-xavfsizmi"
+  ],
+  "sources": [
+    {
+      "url": "https://telegram.org/faq",
+      "title": "Telegram FAQ"
+    },
+    {
+      "url": "https://core.telegram.org/api/gifts",
+      "title": "Telegram Gifts"
+    },
+    {
+      "url": "https://telegram.org/blog/wear-gifts-blockchain-and-more",
+      "title": "Wear Collectible Gifts, Move Gifts to the Blockchain…"
+    },
+    {
+      "url": "https://core.telegram.org/api/srp",
+      "title": "Two-factor authentication"
+    }
+  ],
+  "intent": "Telefoni, SIM-kartasi yoki akkauntini yo‘qotgan yoki o‘g‘irlatgan Telegram foydalanuvchisi «telegram akkaunt yo‘qolsa sovg‘alar nima bo‘ladi» deb qidiradi. U sovg‘a va NFT’larini qanday qaytarish hamda oldindan qanday himoyalashni bilmoqchi."
+}
