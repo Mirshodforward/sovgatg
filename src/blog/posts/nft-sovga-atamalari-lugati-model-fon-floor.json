@@ -1,0 +1,81 @@
+{
+  "slug": "nft-sovga-atamalari-lugati-model-fon-floor",
+  "date": "2026-12-02",
+  "reviewed": "2026-12-02",
+  "category": "nft",
+  "title": "NFT sovg‘a atamalari: model, fon, belgi, tiraj, floor va upgrade nima?",
+  "excerpt": "Model — sovg‘a shakli, fon — orqa rang, belgi — qo‘shimcha naqsh, upgrade esa giftni kolleksionga aylantiradi. «Floor» rasmiy atama emas: narxni Value bilan solishtiring.",
+  "content": "Kolleksion sovg‘a tanlayotganda uchraydigan so‘zlarni besh guruhga bo‘ldik: sovg‘a turlari, ko‘rinish xususiyatlari, bozor, texnik va xavfsizlik atamalari. Har bir atama uchun qisqa ta’rif va xaridda nimaga qarash kerakligi berilgan.\n\n## Lug‘at kimga kerak va unda qaysi atamalar bor?\n\nLug‘at do‘stiga kolleksion sovg‘a olmoqchi bo‘lgan odam uchun yozilgan. Atamalar guruhlari:\n\n- **Sovg‘a turlari:** oddiy sovg‘a, cheklangan sovg‘a, kolleksion sovg‘a, Stars’ga aylantirish, tiraj, upgrade.\n- **Ko‘rinish xususiyatlari:** model, fon, belgi, raqam, noyoblik.\n- **Bozor:** ichki bozor, Unlist, o‘tkazish va qayta sotish, Value, floor narx, taklif, auksion.\n- **Texnik atamalar:** TON NFT, TON hamyon, Fragment, sovg‘a mavzusi, kolleksiya, mahkamlash.\n- **Xavfsizlik:** imzo va izoh, yashirin ism, spam NFT.\n\nRasmiy Telegram manbalarida yo‘q so‘zlar alohida belgilab qo‘yilgan: ular savdogarlar orasida ishlatiladi, ilovada esa boshqa nom bilan chiqishi yoki umuman chiqmasligi mumkin. Stars’ga oid atamalar bu yerga kiritilmagan. Narxlar ham yozilmagan: aniq summani botda tekshirasiz.\n\n## Oddiy, cheklangan va kolleksion sovg‘a: farqi nima?\n\n| Atama | Oddiy tilda | Sovg‘a qiluvchi uchun ma’nosi |\n|---|---|---|\n| Oddiy sovg‘a (gift) | Stars bilan to‘lanadigan, xabar bilan birga foydalanuvchi yoki kanalga yuboriladigan animatsiyali sovg‘a | Tez tabrik uchun: tug‘ilgan kun, minnatdorchilik, kichik bayram |\n| Cheklangan (limited) sovg‘a | Cheklangan kolleksiyaga kiradigan sovg‘a. Yangi to‘plamlar auksion orqali chiqadi, ba’zilari faqat Premium foydalanuvchilarga ochiq | Hamma ham ololmaydi, shuning uchun esda qoladi |\n| Kolleksion sovg‘a | Maxsus xususiyatlari bor sovg‘a, uni boshqa foydalanuvchiga o‘tkazsa bo‘ladi | Qimmatroq, profilda alohida ko‘rinadigan sovg‘a |\n| Stars’ga aylantirish | Egasi o‘ziga tegishli sovg‘ani Stars’ga aylantira oladi | Buni oluvchi hal qiladi. Ilovadagi ogohlantirishni o‘qimay shoshilmagan ma’qul |\n\nTa’riflar [Telegram FAQ](https://telegram.org/faq) va [Telegram Gifts API](https://core.telegram.org/api/gifts) sahifalariga tayanadi.\n\nKundalik nutqda «NFT sovg‘a» va «kolleksion sovg‘a» bir xil ma’noda ishlatiladi. Rasmiy matnlarda «collectible gift» deyiladi. Haqiqiy NFT’ga u TON blokcheyniga chiqarilganda aylanadi — bu haqda texnik atamalar bo‘limida.\n\n**Tiraj.** Savdogarlar bu so‘z bilan kolleksiyada jami nechta nusxa borligini aytishadi. Biz tekshirgan rasmiy manbalarda «tiraj»ning ta’rifi ham, cheklangan sovg‘alarning aniq soni ham ko‘rsatilmagan. Kerakli kolleksiya bo‘yicha ma’lumotni botda tekshiring.\n\n## Upgrade nima va uni kim to‘laydi?\n\nUpgrade — olingan sovg‘ani kolleksion sovg‘aga aylantirish ([Telegram Gifts API](https://core.telegram.org/api/gifts)). Shundan keyin sovg‘a o‘z modeli, foni, belgisi va raqamiga ega bo‘ladi.\n\nUpgrade Stars bilan to‘lanadi. Uni oluvchi o‘zi qilishi yoki yuboruvchi oldindan to‘lab qo‘yishi mumkin ([Telegram FAQ](https://telegram.org/faq)). Yana bir yo‘l: birovning profilida turgan sovg‘aning upgrade narxini Stars bilan to‘lab qo‘yasiz, keyin egasi upgrade qilsa, o‘zi to‘lamaydi ([Telegram blogi](https://telegram.org/blog/profile-music-gift-themes)).\n\nSovg‘a qiluvchi uchun bu qulay variant: oddiy sovg‘a yuborasiz, upgrade’ni esa do‘stingiz o‘zi xohlagan paytda qiladi. Upgrade necha Stars turishi rasmiy manbada aniq ko‘rsatilmagan.\n\nUpgrade paytida asl matn, yuboruvchi va oluvchi ma’lumotlarini saqlab qolish mumkin. Imzo va izoh keyin qanday ko‘rinishi haqida [NFT sovg‘adagi izoh va imzo](/blog/nft-sovga-izohi-va-yuboruvchi-imzosi/) maqolasida o‘qing.\n\n## Model, fon, belgi va raqam: kolleksion sovg‘a ko‘rinishi nimadan iborat?\n\n[Telegram FAQ](https://telegram.org/faq)ga ko‘ra, kolleksion sovg‘aning ko‘rinishi Telegram rassomlari chizgan uch qismdan iborat: model, fon va belgi. Ularga raqam qo‘shiladi.\n\n- **Model** — sovg‘aning o‘zi, ya’ni shakli va chizilishi. Alohida rasmiy ta’rifi yo‘q, FAQ uni ko‘rinish qismlaridan biri sifatida sanaydi. Xaridda: do‘stingiz didiga eng ko‘p shu qism mos kelishi kerak.\n- **Fon** (backdrop) — sovg‘a orqasidagi rang. Kolleksion sovg‘ani emoji-status qilib qo‘ysangiz, profil ko‘rinishi uning foni va belgisiga moslashadi ([Telegram blogi](https://telegram.org/blog/wear-gifts-blockchain-and-more)). Xaridda: oluvchi profilida qanday ko‘rinishini tasavvur qiling.\n- **Belgi** (symbol) — ko‘rinishning uchinchi qismi, qo‘shimcha naqsh. Xaridda: u ham profil bezagiga ta’sir qiladi, shuning uchun fon bilan birga tanlang.\n- **Raqam** — nusxaning raqami. Auksionda u reytingdagi o‘ringa qarab beriladi. Xaridda: raqam narxga ta’sir qilishi rasmiy manbada aytilmagan, narxni Value bo‘yicha baholang.\n- **Noyoblik** — ba’zi kombinatsiyalar boshqalaridan noyobroq. API’da har bir xususiyatning chiqish ehtimolini ko‘rsatadigan ko‘rsatkich bor. Noyoblik darajalarining nomlari va foizlari rasmiy manbada tasdiqlanmagan, shuning uchun ularni yozmadik.\n\nMisol: modeli bir xil, foni boshqa ikki sovg‘a — ikki xil nusxa. Profilda ham, chat mavzusida ham ular har xil ko‘rinadi.\n\n## Bozor atamalari: Value, floor, taklif va auksion nimani bildiradi?\n\n| Atama | Ma’nosi | Rasmiy manbada bormi |\n|---|---|---|\n| Ichki bozor | Telegram ichida kolleksion sovg‘alar Stars bilan sotiladi va sotib olinadi. Sotuvchi narxni Stars’da qo‘yadi, xaridor model, fon yoki belgi bo‘yicha filtrlaydi | Ha |\n| Unlist | Sotuvga qo‘yilgan sovg‘ani sotuvdan olish tugmasi | Ha |\n| O‘tkazish va qayta sotish | Egasi sovg‘ani boshqa odamga o‘tkazishi, qayta sotishi yoki eksport qilishi mumkin | Ha |\n| Value | Sovg‘aning taxminiy qayta sotish narxi. Ochsangiz, shu kolleksiyadagi o‘rtacha sotuv narxi kabi statistika chiqadi | Ha |\n| Floor narx | Savdogarlar so‘zi, odatda kolleksiyadagi eng past narx ma’nosida | Yo‘q |\n| Taklif (offer) | Birovning profilidagi kolleksion sovg‘ani sotib olish taklifi | Ha |\n| Auksion | Yangi kolleksiyalarni bir necha raundda sotish usuli | Ha |\n\nManbalar: [bozor haqidagi e’lon](https://telegram.org/blog/gift-marketplace-and-more), [Value haqidagi e’lon](https://telegram.org/blog/profile-music-gift-themes), [Telegram FAQ](https://telegram.org/faq).\n\n**Floor narx** rasmiy atama emas. Narxni solishtirmoqchi bo‘lsangiz, ilovadagi Value va o‘rtacha sotuv narxiga qarang.\n\n**Taklif** berilganda to‘lov band qilinadi. Egasi rad etsa yoki taklif muddati o‘tsa, pul avtomatik qaytariladi. Taklif qancha vaqt amal qilishi rasmiy manbada aniq ko‘rsatilmagan.\n\n**Auksionda** yutmagan stavkalar keyingi raundga o‘tadi, ishlatilmaganlari qaytariladi. Sovg‘a raqami reytingdagi o‘rningizga bog‘liq.\n\nIchki bozor, tashqi marketpleys va vositachi xizmatni solishtirish uchun [NFT sovg‘a marketpleysi](/blog/nft-sovga-marketpleysdan-olish-xavfsizmi/) maqolasini o‘qing.\n\n## TON NFT, hamyon va Fragment: texnik atamalar sovg‘a qiluvchiga kerakmi?\n\nKo‘pincha kerak emas. Ular sovg‘ani Telegram’dan tashqariga chiqarmoqchi bo‘lgan egaga kerak bo‘ladi.\n\n- **Blokcheynga chiqarish (TON NFT)** — kolleksion sovg‘ani TON blokcheynidagi NFT’ga aylantirish. Bunda uni [Fragment](https://fragment.com)ga import qilish uchun havola beriladi ([Telegram Gifts API](https://core.telegram.org/api/gifts)). Chiqarishdan oldin qancha kutish va komissiya rasmiy manbada aniq ko‘rsatilmagan.\n- **TON hamyon** — sovg‘ani TON hamyoniga o‘tkazsangiz, uni tashqi servislarga ulash mumkin bo‘ladi. Do‘stga @username orqali sovg‘a qilish uchun hamyon shart emas, batafsil: [NFT sovg‘a uchun TON hamyon kerakmi](/blog/nft-sovga-uchun-ton-hamyon-kerakmi/).\n- **Fragment** — blokcheynda turgan sovg‘ani akkaunt Fragment’ga ulangan bo‘lsa, profilda ko‘rsatish mumkin.\n- **Sovg‘a mavzusi** — ba’zi kolleksion sovg‘alarni chat mavzusi qilib qo‘ysa bo‘ladi. Mavzu sovg‘aning modeli va fonidan yasaladi, uni ochishning yagona yo‘li — sovg‘aga ega bo‘lish. Xaridda: bu imkoniyat hamma sovg‘ada yo‘q, tanlagan nusxangiz bo‘yicha botda tekshiring.\n- **Kolleksiya** — bir nechta kolleksion sovg‘ani bitta guruhga jamlash.\n- **Mahkamlash** — sovg‘ani foydalanuvchi yoki uning kanali profilining tepasiga qo‘yish.\n\n## Imzo, yashirin ism va spam NFT: xavfsizlik atamalari\n\n- **Imzo va izoh** — sovg‘ani kim yuborgani va uning xabari. Bu tavsifni Stars to‘lab olib tashlash mumkin ([Telegram FAQ](https://telegram.org/faq)).\n- **Yashirin ism** — yuboruvchi o‘z ismini oluvchi profiliga kirgan boshqa odamlardan yashira oladi. Sovg‘a egasi o‘z nomini yashira olishi rasmiy manbada tasdiqlanmagan. Egasi ko‘rinmaydigan sovg‘ani qanday olish haqida [bu maqolada](/blog/egasi-yashirin-nft-sovgani-sotib-olish/) yozilgan.\n- **Spam NFT** — rasmiy ta’rifi yo‘q. Hamyonga sababsiz tushgan, ichida havola bor noma’lum NFT shubhali bo‘lishi mumkin: [NFT sovg‘ami yoki spammi](/blog/notanish-nft-sovga-yoki-spam-farqi/).\n- **Haqiqiylikni tekshirish** — blokcheynga chiqarilgan sovg‘ani eksplorerda ko‘rish mumkin, lekin ayrim eksplorer saytlarining rasmiyligi tasdiqlanmagan: [gram.org’da tekshirish haqida](/blog/nft-sovga-gram-org-eksplorerda-tekshirish/).\n\n> SovgaTG faqat oluvchining @username’ini so‘raydi. Parol, SMS kod yoki hamyon kaliti so‘ralmaydi. «Sotuvchi» shulardan birini so‘rasa, suhbatni to‘xtating.\n\n## Xaridda nimaga qarash kerak va sovg‘ani qanday yuborasiz?\n\n1. Kolleksiyani tanlang va do‘stingiz didiga mos modelni toping.\n2. Fon va belgini sovg‘a uning profilida qanday ko‘rinishiga qarab tanlang.\n3. Noyoblik va raqamga qarang, lekin faqat raqamga qarab qaror qilmang.\n4. Narxni Value va o‘rtacha sotuv narxi bilan solishtiring. «Floor» rasmiy ko‘rsatkich emas.\n5. Sovg‘a chat mavzusi bo‘la oladimi, tekshiring: oluvchi uchun bu qo‘shimcha imkoniyat.\n6. [@StarsPaymee_bot](https://t.me/StarsPaymee_bot) botida kolleksion giftni tanlang. Narx bozor narxi va xizmat haqidan iborat, aniq summani botda tekshiring. To‘lov so‘mda: Uzcard, Humo, Click, Payme, Paynet yoki bot balansi. Do‘stingizning faqat @username’i kerak.\n7. Sovg‘a bayram kuni yetishi kerak bo‘lsa, [rejalashtirilgan sovg‘a](/rejalashtirilgan-sovga/)dan foydalaning: to‘lov bugun qilinadi, sovg‘a belgilangan sana va daqiqada yetadi. Narxga muddat ustamasi qo‘shiladi, yetkazishdan oldin buyurtmani bekor qilib, pulni qaytarib olsa bo‘ladi. Avval sinab ko‘rmoqchi bo‘lsangiz, [NFT sovg‘ani 1 kundan ijaraga oling](/nft-sovga-ijara/).\n\nKolleksion sovg‘a xaridi haqida batafsil — [NFT gift sotib olish](/nft-gift-sotib-olish/) sahifasida. Sovg‘a yetkazilmasa, to‘langan summa balansga to‘liq qaytadi. Savol tug‘ilsa, [@StarsPaymeeSupport](https://t.me/StarsPaymeeSupport)ga yozing.",
+  "faq": [
+    {
+      "q": "NFT sovg‘a bilan kolleksion sovg‘a bir narsami?",
+      "a": "Kundalik nutqda ha, ikkalasi bir xil ma’noda ishlatiladi. Telegram rasman «kolleksion sovg‘a» deydi, TON blokcheyniga chiqarilgandagina u haqiqiy NFT bo‘ladi."
+    },
+    {
+      "q": "Floor narx Telegram ilovasida ko‘rinadimi?",
+      "a": "Rasmiy manbalarda bunday atama yo‘q. Ilovadagi Value maydoni taxminiy qayta sotish narxini, uni ochsangiz kolleksiyadagi o‘rtacha sotuv narxini ko‘rsatadi."
+    },
+    {
+      "q": "Noyob fon yoki belgi narxga ta’sir qiladimi?",
+      "a": "Telegram ba’zi kombinatsiyalar noyobroq ekanini aytadi, lekin buning narxga ta’sirini rasman yozmagan. Bir xil fon yoki belgili nusxalarni bozorda solishtirib ko‘ring."
+    },
+    {
+      "q": "Do‘stimga oddiy sovg‘a yuborib, upgrade’ni men to‘lab qo‘ysam bo‘ladimi?",
+      "a": "Ha, Telegram’da yuboruvchi upgrade’ni oldindan to‘lay oladi. Do‘stingiz profilida allaqachon turgan sovg‘a uchun ham upgrade narxini Stars bilan to‘lab qo‘yish mumkin."
+    },
+    {
+      "q": "Sovg‘a raqami kichik bo‘lsa, u qimmatroqmi?",
+      "a": "Rasmiy manbalarda raqamning narxga ta’siri haqida gap yo‘q. Auksionda raqam reytingdagi o‘ringa qarab beriladi, shuning uchun narxni Value bo‘yicha baholang."
+    },
+    {
+      "q": "Kolleksion sovg‘ani sovg‘a qilish uchun TON hamyon yoki Fragment kerakmi?",
+      "a": "Yo‘q. SovgaTG’da kolleksion giftni so‘mda olib, do‘stingizning @username’iga yuborasiz. Hamyon va Fragment sovg‘ani blokcheynga chiqarmoqchi bo‘lgan egaga kerak."
+    },
+    {
+      "q": "Profilimdagi kolleksion sovg‘aga notanish odam taklif yuborsa nima qilaman?",
+      "a": "Taklif Telegram ichida ko‘rib chiqiladi: rad etsangiz yoki muddati o‘tsa, xaridorning band qilingan puli unga avtomatik qaytadi. «Taklif» bahonasida tashqi havola, kod yoki hamyon ulash so‘ralsa, javob bermang."
+    }
+  ],
+  "keywords": [
+    "nft sovga atamalari",
+    "nft sovga modeli nima",
+    "floor narx nima",
+    "telegram sovga upgrade nima",
+    "kolleksion sovga fon va belgi",
+    "nft sovga tiraji",
+    "telegram gift noyoblik",
+    "термины nft подарков telegram",
+    "что такое модель фон символ подарка telegram",
+    "флор подарков telegram что это",
+    "улучшение подарка telegram что это"
+  ],
+  "related": [
+    "nft-sovga-marketpleysdan-olish-xavfsizmi",
+    "nft-sovga-izohi-va-yuboruvchi-imzosi",
+    "egasi-yashirin-nft-sovgani-sotib-olish",
+    "nft-sovga-uchun-ton-hamyon-kerakmi"
+  ],
+  "sources": [
+    {
+      "url": "https://telegram.org/faq",
+      "title": "Telegram FAQ"
+    },
+    {
+      "url": "https://core.telegram.org/api/gifts",
+      "title": "Telegram Gifts (API)"
+    },
+    {
+      "url": "https://telegram.org/blog/profile-music-gift-themes",
+      "title": "Music on Profiles, … Gift Themes"
+    },
+    {
+      "url": "https://telegram.org/blog/wear-gifts-blockchain-and-more",
+      "title": "Wear Collectible Gifts, Move Gifts to the Blockchain…"
+    },
+    {
+      "url": "https://telegram.org/blog/gift-marketplace-and-more",
+      "title": "Gift Marketplace…"
+    }
+  ],
+  "intent": "Kolleksion NFT sovg‘a olmoqchi yoki sovg‘a qilmoqchi bo‘lgan Telegram foydalanuvchisi «NFT sovg‘a modeli nima», «floor narx nima», «tiraj nima», «upgrade nima» kabi so‘zlar bilan atamalarning oddiy tildagi ma’nosini va xaridda nimaga qarashni qidiradi."
+}
