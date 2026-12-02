@@ -1,0 +1,82 @@
+{
+  "slug": "nft-sovgani-ulashish-havola-story-maxfiylik",
+  "date": "2026-12-02",
+  "reviewed": "2026-12-02",
+  "category": "nft",
+  "title": "NFT sovg‘ani qanday ulashish mumkin: havola, story, profil va maxfiylik",
+  "excerpt": "NFT sovg‘ani t.me/nft havolasi orqali chatga yoki kanalga ulashasiz, story’ga qo‘yasiz yoki profilda ko‘rsatasiz. Ulashishdan oldin maxfiylikni tekshiring va hech kimga kod bermang.",
+  "content": "## Kolleksion sovg‘aning havolasi qanday ko‘rinadi?\n\nHar bir kolleksion sovg‘aning t.me/nft ko‘rinishidagi alohida havolasi bor. Uni do‘stingizga yuborishingiz yoki kanalga joylashingiz mumkin. Bu Telegram’ning [rasmiy blogidagi e’londa](https://telegram.org/blog/wear-gifts-blockchain-and-more) aytilgan.\n\nTexnik hujjatga ko‘ra, bunday havola aynan bitta noyob kolleksion sovg‘ani bildiradi. Havoladagi t.me/nft/ dan keyingi qism shu sovg‘aning identifikatori ([Deep links](https://core.telegram.org/api/links)). Noyob sovg‘a haqidagi ma’lumot ham shu havola orqali ulashiladi ([Telegram Gifts](https://core.telegram.org/api/gifts)).\n\nKolleksion sovg‘aning ko‘rinishi o‘ziga xos bo‘ladi, unga raqam ham beriladi. Ko‘rinish qismlari qanday nomlanishini [NFT sovg‘a atamalari lug‘atidan](/blog/nft-sovga-atamalari-lugati-model-fon-floor/) bilib olasiz.\n\nHavolani ochgan odam aynan nimani ko‘rishi, jumladan egasini ko‘ra olish-olmasligi rasmiy manbada aniq ko‘rsatilmagan. Shuning uchun quyidagicha harakat qiling:\n\n- Havolani qo‘lda yozmang, uni ilovadagi sovg‘aning o‘zidan nusxalang. Shunda ortiqcha harf yoki begona domen qo‘shilib qolmaydi.\n- Avval havolani o‘zingizga, «Saqlangan xabarlar»ga yuborib ko‘ring.\n- Siz sovg‘a egasisiz, shuning uchun sahifa sizga boshqacha ko‘rinishi mumkin. Ishonchli bir do‘stingizdan havolani ochib, nimani ko‘rganini aytib berishini so‘rang.\n\n## NFT sovg‘ani qaysi yo‘llar bilan ko‘rsatsa bo‘ladi?\n\n| Yo‘l | Kim ko‘radi | Rasmiy manbada nima deyilgan |\n|---|---|---|\n| Chatga havola | O‘sha suhbat ishtirokchilari | t.me/nft havolasini do‘stlarga yuborish mumkin |\n| Kanal posti | Kanalni o‘qiydiganlar | Havolani kanalga joylash mumkin |\n| Story | Story’ni ko‘ra oladiganlar | Kolleksion sovg‘a o‘z menyusidan story’ga ulashiladi |\n| Profilda ko‘rsatish | Barcha foydalanuvchilar | Profilda ko‘rsatilgan sovg‘ani hamma ko‘ra oladi |\n| Tepaga mahkamlash | Profilingizni ochganlar | Sovg‘ani o‘z profilingiz yoki kanalingiz tepasiga mahkamlash mumkin |\n| Kolleksiyalar | Profil yoki kanalga kirganlar | Sovg‘alarni mavzu, noyoblik yoki boshqa belgi bo‘yicha guruhlash mumkin |\n| Emoji status | Ismingizni ko‘rganlar | Sovg‘ani emoji status qilib «kiyish» mumkin |\n| Blokcheyndagi sovg‘a | Profilingizni ochganlar | Akkaunt Fragment’ga ulansa, sovg‘a profilda ko‘rinadi |\n\nBitta odamga ko‘rsatmoqchi bo‘lsangiz, chatga yuboring. Ko‘pchilikka vaqtincha ko‘rsatish uchun story qulay. Doim ko‘rinib turishini istasangiz, profil yoki kanaldan foydalaning.\n\n## NFT sovg‘ani story’ga qanday qo‘yish kerak?\n\nTelegram blogida quyidagi yo‘l ko‘rsatilgan:\n\n1. «Mening profilim»ni (My Profile) oching.\n2. «Sovg‘alar» (Gifts) bo‘limiga o‘ting.\n3. Kerakli sovg‘ani bosing.\n4. «Ulashish» → «Story’ga joylash»ni (Share → Post to Story) tanlang.\n5. Joylashdan oldin story kimga ko‘rinishini ilovadagi sozlamada tekshiring.\n\n[Telegram FAQ](https://telegram.org/faq)’da ham kolleksion sovg‘ani o‘z menyusidan story’ga ulashish mumkinligi aytilgan.\n\n**iOS va Android.** Rasmiy blog bitta yo‘lni ko‘rsatadi. Ikki tizimda tugmalar boshqa joyda turishi yoki turmasligi manbada aytilmagan. Menyuda «Ulashish» chiqmasa, ilovani yangilab, sovg‘ani qayta oching.\n\nKompyuterdan story qo‘yish masalasi [alohida maqolada](/blog/desktop-sovgani-story-ulashish-mumkinmi/) yoritilgan.\n\nQimmat nusxani ko‘pchilikka ko‘rsatishdan oldin o‘ylab ko‘ring. Story qancha kam odamga ko‘rinsa, sovg‘angizga keraksiz qiziqish shuncha kam bo‘ladi.\n\n## Sovg‘ani profilda qanday ko‘rsatish, mahkamlash va kolleksiyaga ajratish mumkin?\n\nAvval shuni yodda tuting: hujjatga ko‘ra, profilda ko‘rsatilgan sovg‘ani [barcha foydalanuvchilar ko‘ra oladi](https://core.telegram.org/api/gifts). Profilda faqat hammaga ko‘rinishiga rozi bo‘lgan sovg‘alarni qoldiring.\n\n### Tepaga mahkamlash\n\nKelgan sovg‘ani profilingiz tepasiga yoki o‘zingizga tegishli kanal profilining tepasiga mahkamlash mumkin. Nechta sovg‘a mahkamlash mumkinligi bo‘yicha manbalar bir xil gapirmaydi, chegarani ilovaning o‘zida ko‘rasiz.\n\n### Kolleksiyalarga ajratish\n\n[Blogdagi e’longa](https://telegram.org/blog/post-search-story-albums-and-more) ko‘ra, sovg‘a kolleksiyaga bunday qo‘shiladi:\n\n1. Profilingizda yoki kanalda «Gifts» bo‘limini oching.\n2. Sovg‘ani tanlang.\n3. «Add Collection»ni bosing.\n\nSovg‘alarni mavzu, noyoblik yoki istalgan boshqa belgi bo‘yicha guruhlash mumkin. Bitta sovg‘a bir nechta kolleksiyada tura oladi. Kolleksiyalar soni va har biriga nechta sovg‘a sig‘ishi rasmiy manbada aniq ko‘rsatilmagan.\n\n### Emoji status qilib kiyish\n\n«Mening profilim» → «Sovg‘alar» → sovg‘a → «Wear». Shundan keyin sovg‘a ismingiz yonida emoji status bo‘lib ko‘rinadi.\n\n### Blokcheyndagi sovg‘a\n\nSovg‘ani TON blokcheyniga ko‘chirgan bo‘lsangiz, akkauntni Fragment’ga ulab, uni profilda ko‘rsatishingiz mumkin.\n\n## Kanal obunachilariga va do‘stlarga qanday ko‘rsatiladi?\n\n- **Kanal posti.** Sovg‘a havolasini olib, postga qo‘ying. Sovg‘ani kanal postida e’lon qilishning alohida rasmiy qadamlari topilmadi, shuning uchun havolali oddiy post bilan boshlang.\n- **Kanal profili.** Obunachilar kanalga sovg‘a yuborishi mumkin, bu sovg‘alar kanal profilida ko‘rinadi. Kanal egasi ularni tepaga mahkamlab, kolleksiyalarga ajrata oladi.\n- **Chat.** Havolani do‘stingizga oddiy xabar qilib yuboring. Story’dan farqli o‘laroq, u faqat o‘sha suhbatda qoladi.\n- **Tanlov va tabrik.** Obunachiga kolleksion NFT sovg‘a qilmoqchi bo‘lsangiz, uni [SovgaTG botida](https://t.me/StarsPaymee_bot) so‘mda sotib olib, g‘olibning @username’iga yuborishingiz mumkin. Narx bozor narxi va xizmat haqidan iborat, aniq summani botda tekshiring. Batafsil ma’lumot [NFT gift sotib olish](/nft-gift-sotib-olish/) sahifasida.\n\n## Ulashishdan oldin nimani yashirish kerak?\n\n- **Sovg‘alar sozlamalari.** Sozlamalar → Maxfiylik va xavfsizlik → Sovg‘alar bo‘limini ochib, sozlamalarni ko‘rib chiqing.\n- **Yuboruvchi ismi.** Sovg‘ani yuborgan odam o‘z ismini oluvchi profiliga kirganlardan yashira oladi. Sovg‘a tavsifini, ya’ni kim yuborgani va uning xabarini, Stars evaziga olib tashlash mumkin. Batafsil ma’lumot [NFT sovg‘adagi izoh va imzo](/blog/nft-sovga-izohi-va-yuboruvchi-imzosi/) maqolasida.\n- **Sovg‘a egasi.** Kolleksion sovg‘a egasini yashiradigan alohida sozlama biz tekshirgan rasmiy manbalarda topilmadi. Egasi ko‘rinmaydigan sovg‘ani sotib olish haqida [alohida maqola](/blog/egasi-yashirin-nft-sovgani-sotib-olish/) bor.\n- **Ortiqcha ma’lumot.** Havola, profil skrinshoti va story bir joyga yig‘ilsa, siz haqingizda keraksiz ma’lumot oshkor bo‘ladi. Qimmat nusxani ochiq profilda ko‘rsatish shart emas: uni chatda tanlangan odamlarga ko‘rsatsangiz ham bo‘ladi.\n\n## Qimmat NFT sovg‘ani ko‘rsatsangiz, firibgarlar nima qilishi mumkin?\n\nRasmiy manbalarda NFT sovg‘alarga qaratilgan aniq aldov sxemalari tasvirlanmagan. Shuning uchun quyida faqat tekshirilgan qoidalar va umumiy ehtiyot choralari keltirilgan.\n\n- [Telegram FAQ](https://telegram.org/faq)’ga ko‘ra, kirish kodini hech kimga, jumladan boshqa servis va ilovalarga ham, aytmaslik kerak. «Sovg‘angizni tekshirib beramiz» yoki «baholab beramiz» degan odam kod, parol yoki login so‘rasa, suhbatni to‘xtating.\n- Kolleksion sovg‘ani boshqa foydalanuvchiga o‘tkazish yoki TON blokcheyniga ko‘chirish mumkin. Kimdir sovg‘ani «tekshirish uchun» o‘ziga o‘tkazishingizni so‘rasa, rozi bo‘lmang: o‘tkazilgan sovg‘a sizda qolmaydi.\n- Kimdir sizning nomingizdan aldov qilayotgan bo‘lsa, Telegram’dagi @NoToScam’ga yozing.\n\n> Havolani ochish yoki sovg‘ani ko‘rish uchun kod, parol yoki hamyon so‘ralishi rasmiy manbalarda tasvirlanmagan. Shulardan birini so‘rashsa, hech narsa kiritmang.\n\n## Sovg‘a havolasi soxta emasligini qanday tekshirasiz?\n\n1. **Domenni harfma-harf o‘qing.** Rasmiy havola t.me/nft ko‘rinishida bo‘ladi. Harfi almashtirilgan yoki qo‘shimcha so‘z qo‘shilgan domenni ochmang. Soxta domenlar ro‘yxati rasmiy manbada yo‘q, bu umumiy ehtiyot chorasi.\n2. **Ochilgan sahifaga qarang.** Havola Telegram’da bitta aniq sovg‘ani ochishi kerak. Telefon raqami, kod yoki login so‘raydigan sahifa chiqsa, hech narsa kiritmang. Bunday havolalarning oqibati haqida [soxta sovg‘a havolasi](/blog/soxta-sovga-havolasi-akkaunt-cheklovi/) maqolasida yozilgan.\n3. **Talablarni tekshiring.** Sovg‘ani ko‘rish uchun hamyon ulash yoki to‘lov qilish so‘ralsa, to‘xtang: bu oddiy ko‘rish emas.\n4. **Blokcheyndagi nusxani tekshiring.** Blokcheynga chiqarilgan sovg‘ani TON eksplorerida ko‘rish mumkin. gram.org bo‘yicha ogohlantirishni [bu maqolada](/blog/nft-sovga-gram-org-eksplorerda-tekshirish/) o‘qing.\n5. **Faqat @username bering.** SovgaTG orqali sovg‘a yuborishda faqat qabul qiluvchining @username’i kerak. Parol, SMS kod va ro‘yxatdan o‘tish so‘ralmaydi. Savol tug‘ilsa, [@StarsPaymeeSupport](https://t.me/StarsPaymeeSupport)ga yozing.",
+  "faq": [
+    {
+      "q": "NFT sovg‘a havolasini qayerdan olaman?",
+      "a": "Havolani ilovadagi sovg‘aning o‘zidan oling: «Mening profilim» → «Sovg‘alar» bo‘limida sovg‘ani oching. Uni qo‘lda yozmang, aks holda domen xato bo‘lib qolishi mumkin."
+    },
+    {
+      "q": "t.me/nft havolasini ochgan do‘stim sovg‘a egasi kimligini ko‘radimi?",
+      "a": "Bu rasmiy manbalarda aniq ko‘rsatilmagan. Havolani keng ulashishdan oldin ishonchli bir do‘stingiz uni ochib ko‘rsin."
+    },
+    {
+      "q": "Android va iPhone’da sovg‘ani story’ga qo‘yish bir xilmi?",
+      "a": "Telegram blogida bitta yo‘l bor: profil → sovg‘alar → sovg‘a → «Ulashish» → «Story’ga joylash». Platformalar o‘rtasida farq bor-yo‘qligi rasmiy manbada aytilmagan."
+    },
+    {
+      "q": "Profildagi sovg‘ani faqat do‘stlarim ko‘radigan qilsa bo‘ladimi?",
+      "a": "Texnik hujjatga ko‘ra, profilda ko‘rsatilgan sovg‘a hammaga ochiq. Uni faqat do‘stlarga cheklash bo‘yicha tasdiqlangan ma’lumot topilmadi, Sozlamalar → Maxfiylik va xavfsizlik → Sovg‘alar bo‘limini o‘zingiz tekshiring."
+    },
+    {
+      "q": "Blokcheynga ko‘chirilgan NFT sovg‘ani profilda ko‘rsatish mumkinmi?",
+      "a": "Ha, buning uchun akkauntingizni Fragment’ga ulashingiz kerak."
+    },
+    {
+      "q": "Kimdir NFT sovg‘amni «tekshirish» uchun o‘ziga o‘tkazishimni so‘rayapti — nima qilay?",
+      "a": "Rad eting: o‘tkazilgan kolleksion sovg‘a sizga tegishli bo‘lmay qoladi. Kod yoki parol ham bermang. Sizning nomingizdan aldov qilinayotgan bo‘lsa, @NoToScam’ga yozing."
+    },
+    {
+      "q": "Kanalimga obunachilar yuborgan sovg‘alarni qanday tartiblayman?",
+      "a": "Kanalning «Gifts» bo‘limida sovg‘ani tanlab, «Add Collection» orqali mavzuga mos kolleksiyaga qo‘shing. Eng ko‘zga ko‘rinishi kerak bo‘lgan sovg‘ani kanal profilining tepasiga mahkamlang."
+    }
+  ],
+  "keywords": [
+    "nft sovg'ani ulashish",
+    "kolleksion sovg'a havolasi",
+    "t.me/nft havola",
+    "nft sovg'ani story'ga qo'yish",
+    "telegram sovg'ani profilga mahkamlash",
+    "sovg'a kolleksiyasi telegram",
+    "nft sovg'a maxfiylik",
+    "как поделиться nft подарком telegram",
+    "ссылка t.me/nft",
+    "коллекционный подарок в историю",
+    "закрепить подарок в профиле telegram",
+    "скрыть подарок telegram"
+  ],
+  "related": [
+    "desktop-sovgani-story-ulashish-mumkinmi",
+    "egasi-yashirin-nft-sovgani-sotib-olish",
+    "soxta-sovga-havolasi-akkaunt-cheklovi",
+    "nft-sovga-gram-org-eksplorerda-tekshirish"
+  ],
+  "sources": [
+    {
+      "url": "https://telegram.org/blog/wear-gifts-blockchain-and-more",
+      "title": "Wear Collectible Gifts, Move Gifts to the Blockchain, Send Gifts to Channels, and More"
+    },
+    {
+      "url": "https://core.telegram.org/api/links",
+      "title": "Deep links"
+    },
+    {
+      "url": "https://core.telegram.org/api/gifts",
+      "title": "Telegram Gifts"
+    },
+    {
+      "url": "https://telegram.org/faq",
+      "title": "Telegram FAQ"
+    },
+    {
+      "url": "https://telegram.org/blog/post-search-story-albums-and-more",
+      "title": "Public Post Search, Story Albums, Gift Collections and More"
+    }
+  ],
+  "intent": "Kolleksion NFT sovg‘a egasi uni do‘stlari yoki obunachilariga t.me/nft havolasi, story, kanal posti va profil orqali qanday ko‘rsatishini va bunda egasini yashirib, firibgarlardan qanday saqlanishini «nft sovg‘ani ulashish» kabi so‘zlar bilan qidiradi."
+}
