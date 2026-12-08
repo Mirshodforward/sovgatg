@@ -1,0 +1,73 @@
+{
+  "slug": "tonnel-yopildi-nft-sovgalar-mrkt",
+  "date": "2026-12-08",
+  "reviewed": "2026-12-08",
+  "category": "nft",
+  "title": "Tonnel yopildimi: giftlar MRKT’ga o‘tadimi, NFT sovg‘ani qayerdan olish?",
+  "excerpt": "Tonnel yopilishi va giftlar MRKT’ga o‘tishi haqidagi gap hozircha faqat kanal postida bor, rasman tasdiqlanmagan. NFT sovg‘ani Telegram bozoridan Stars’ga yoki so‘mda @username orqali olasiz.",
+  "content": "## Tonnel rostdan yopildimi va MRKT’ga o‘tadimi?\n\nHozircha buni tasdiqlab bo‘lmaydi. Tonnel yopilayotgani, platforma MRKT’ga o‘tayotgani va bitim summasi haqidagi gap faqat Telegram kanallarida tarqalgan xabarda bor. Biz tekshirgan rasmiy manbalarda bu haqda e’lon topilmadi.\n\nKanal postida quyidagilar aytilgan:\n\n- platforma egasi uni yopayotganini o‘zi e’lon qilgan;\n- u yerda qolgan giftlar va GRAM MRKT’ga avtomatik o‘tkaziladi, ular balansda paydo bo‘lganda jamoa xabar beradi;\n- USDT va TONNEL tokenlarini Tonnel ilovasidan hozirning o‘zida yechib olsa bo‘ladi.\n\nBularning birortasi rasman tasdiqlanmagan, yechib olish tartibi ham shunday. Postdagi aylanma va bitim summasini takrorlamaymiz, chunki ularni tekshirib bo‘lmadi.\n\nYana bir jihat bor: Tonnel ham, MRKT ham Telegram’ning o‘z servisi emas. Telegram blogida giftni TON hamyonga o‘tkazgandan keyin uni «tashqi servislarga» ulash mumkinligi aytilgan, lekin marketplace nomlari keltirilmagan ([Telegram blogi](https://telegram.org/blog/wear-gifts-blockchain-and-more)). Shuning uchun yangilikni platformaning o‘z ilovasidagi bildirishnoma orqali tekshiring. Chatlarda forward qilinib yurgan postlar va ulardagi havolalar dalil bo‘la olmaydi.\n\n## Tonnel’da gift yoki GRAM qolgan bo‘lsa, hozir nima qilish kerak?\n\n1. Shoshilmang. «Ko‘chirishga ulguring» degan bosim — firibgarlarning odatiy usuli.\n2. Platforma ilovasini chatdagi havoladan emas, o‘zingiz avval ishlatgan joydan oching. Balansingizda nima qolganini yozib oling va skrinshot qiling.\n3. Gift qayerda turganini aniqlang. Telegram profilingizdagi sovg‘alar bo‘limida ko‘rinsa, u Telegram ichida. O‘z TON hamyoningizda NFT sifatida tursa, u blokcheynda. Faqat platforma balansida ko‘rinsa, u platforma hisobida turgan bo‘lishi mumkin. Keyingi qadam shunga bog‘liq.\n4. Ko‘chirish yoki yechib olish tartibi platforma ichida e’lon qilinmaguncha hech qanday «migratsiya» botiga hamyon ulamang. Seed-fraza, parol va SMS kodni hech kimga bermang.\n5. Savol bo‘lsa, platforma ilovasi ichidagi yordam bo‘limiga yozing. O‘zi sizga birinchi bo‘lib yozgan «yordamchi» akkauntlarga javob bermang.\n\nQolgan GRAM yoki daromadni yechish — alohida mavzu. Rasmiy yo‘l — Fragment orqali yechish, Tonnel Cash Out sharti esa tasdiqlanmagan. Batafsil: [Gram Earnings qoldig‘i bilan sovg‘a olish](/blog/gram-earnings-qoldigi-tonnel-sovga-olish/).\n\n## Blokcheyndagi NFT sovg‘a platforma yopilsa ham sizda qoladimi?\n\nGift o‘z TON hamyoningizda bo‘lsa, uning taqdiri bitta marketga bog‘liq emas. Telegram 2025-yil 24-yanvardagi e’lonida collectible giftlarni TON blokcheyni orqali boshqa egaga o‘tkazish yoki auksionga qo‘yish mumkinligini yozgan. O‘sha e’longa ko‘ra, blokcheynga chiqarilgan gift egasining doimiy nazoratida qoladi — hatto u Telegram akkauntiga kira olmay qolsa yoki akkauntni o‘chirib yuborsa ham.\n\nMarket balansidagi gift boshqa holat. U sizning hamyoningizda emas, platforma hisobida turgan bo‘lishi mumkin. Bunday giftni qaytarish platforma qanday tartib e’lon qilishiga bog‘liq. Shuning uchun ilova ichidagi rasmiy xabarni kuting.\n\nTelegram Gifts hujjatida yana bir nechta tafsilot bor ([manba](https://core.telegram.org/api/gifts)):\n\n- collectible gift TON’dagi NFT’ga aylantirilganda, uni Fragment’ga import qilish uchun havola beriladi;\n- ba’zi giftlarni blokcheynga faqat belgilangan sanadan boshlab chiqarish mumkin;\n- ba’zi giftlarni boshqa egaga tekin o‘tkazsa bo‘ladi.\n\nDemak, giftingiz hali blokcheynga chiqmaydigan bo‘lsa, bu xato emas: sanasi kelmagan bo‘lishi mumkin. Qaysi sovg‘a NFT’ga aylanishi haqida batafsil: [qaysi Telegram sovg‘asi TON’da NFT bo‘ladi](/blog/ton-org-telegram-sovgalari-ton-nft-farqi/).\n\n## «Giftlarni ko‘chiring» xabari kelsa, firibgarlikni qanday tanish mumkin?\n\nPlatforma yopilishi haqidagi shov-shuvdan soxta «migratsiya» havolalarini tarqatishda foydalanish oson. Quyidagi belgilardan birini ko‘rsangiz, to‘xtang:\n\n- «bugun ko‘chirmasangiz, giftlar yo‘qoladi» kabi muddat bilan qo‘rqitish;\n- hamyon ulash yoki noma’lum tranzaksiyani imzolashni so‘rash;\n- seed-fraza, bulutli parol yoki SMS kod so‘rash;\n- gift qaytarilishi uchun oldindan to‘lov, Stars yoki «komissiya» talab qilish;\n- taniqli platformaga o‘xshatilgan, lekin nomi bir-ikki harfi bilan farq qiladigan akkaunt yoki bot;\n- referal havolali forward postlar va manbasi noma’lum «rasmiy» xabarlar.\n\nHavolani ochib, hamyon ulab qo‘ygan bo‘lsangiz, hech narsani imzolamang va ulanishni hamyon sozlamalaridan uzing. Xuddi shunday sxema haqida: [GRAM migratsiya xabari firibgarlikmi](/blog/gram-migratsiya-xabari-nft-sovga-firibgarlik/).\n\n## Endi do‘stga NFT sovg‘ani qayerdan olsa bo‘ladi?\n\nBitta market yopilsa ham sovg‘a qilish to‘xtamaydi. Asosiy yo‘llar uchta:\n\n| Yo‘l | Nimada to‘lanadi | Nima kerak | Kimga mos |\n|---|---|---|---|\n| Telegram ichidagi marketplace | Stars | Stars balansi va Telegram ilovasi | Stars’i bor, sovg‘ani ilovaning o‘zida tanlamoqchi bo‘lganga |\n| Tashqi marketpleys | Kripto | TON hamyon | Kripto bilan ishlay oladigan va xavfni o‘zi ko‘taradiganga |\n| SovgaTG | So‘m: Uzcard, Humo, Click, Payme, Paynet yoki bot balansi | Oluvchining @username’i | Kripto hamyoni yoki Stars’i yo‘q odamga |\n\nTelegram’ning o‘z marketplace’i 2025-yil 8-mayda ishga tushgan. Unda collectible giftlarni xavfsiz sotib olish va sotish mumkin, boshqa foydalanuvchilarning giftlari Stars evaziga olinadi ([e’lon](https://telegram.org/blog/gift-marketplace-and-more)). Tashqi marketpleysni tanlasangiz, javobgarlik sizda qoladi: platforma yopilsa, balansdagi aktiv bilan nima bo‘lishini oldindan bilib bo‘lmaydi.\n\nTanlov oddiy: Stars bo‘lsa — Telegram ichidagi bozor, kripto hamyon bo‘lmasa — so‘mda ishlaydigan vositachi. Batafsil taqqoslash: [ichki bozor, tashqi marketpleys va vositachi farqi](/blog/nft-sovga-marketpleysdan-olish-xavfsizmi/). Biror platforma ochilmay qolganda nima qilish haqida: [Getgems ochilmasa, NFT sovg‘ani qayerdan olish](/blog/getgems-ochilmasa-nft-sovga-olish/).\n\n## Qolgan giftni Telegram’ning o‘z bozorida sotsa bo‘ladimi?\n\nHa, agar gift Telegram profilingizda bo‘lsa. Telegram e’loniga ko‘ra:\n\n1. Profilingizda giftni oching.\n2. «Sell» tugmasini bosing.\n3. Narxni Stars’da belgilang.\n\nGift sotilganda narxning komissiya ushlangandan keyingi qismi sizga tushadi. Hujjatda aniq foiz ko‘rsatilmagan: u ilova sozlamalaridan olinadi. Shuning uchun qancha tushishini sotishdan oldin ilovaning o‘zida ko‘ring. Kanallarda yuradigan komissiya raqamlari haqida: [Gift Marketplace komissiyasi rasmiymi](/blog/telegram-gift-marketplace-gram-komissiya-sovga/).\n\nGift tashqi platforma balansida qolgan bo‘lsa, uni avval profilingizga yoki hamyoningizga qaytarish kerak bo‘ladi. Bu tartib esa hozircha rasman e’lon qilinmagan.\n\n## SovgaTG orqali do‘stga NFT sovg‘ani qanday yuborasiz?\n\nKripto hamyon ham, Stars ham bo‘lmasa, kolleksion giftni [so‘mda sotib olish](/nft-gift-sotib-olish/) mumkin. Narx bozor narxi va xizmat haqidan iborat, aniq summani botda tekshiring.\n\n1. [@StarsPaymee_bot](https://t.me/StarsPaymee_bot) botini oching.\n2. Kolleksion NFT gift xizmatini tanlang va do‘stingiz didiga mos nusxani belgilang.\n3. Oluvchining @username’ini kiriting. Ro‘yxatdan o‘tish, parol va SMS kod so‘ralmaydi.\n4. Narxni ko‘rib chiqing va so‘mda to‘lang: Uzcard, Humo, Click, Payme, Paynet yoki bot balansi orqali. Xalqaro karta, dollar hisobi va VPN kerak emas.\n5. Sovg‘a do‘stingiz profilida paydo bo‘lganini tekshiring.\n\n@username’ni to‘lovdan oldin yana bir bor solishtiring: bitta harf xato bo‘lsa, sovg‘a boshqa odamga ketishi mumkin.\n\nBoshqa variantlar:\n\n- **Ijara.** NFT sovg‘ani 1 kundan boshlab ijaraga olish mumkin: [NFT sovg‘a ijarasi](/nft-sovga-ijara/).\n- **Rejalashtirilgan sovg‘a.** Bugun to‘laysiz, sovg‘a tug‘ilgan kun yoki bayramda belgilangan sana va daqiqada o‘zi yetib boradi. Narxga muddat ustamasi (0–12%) qo‘shiladi. Yetkazishdan oldin bekor qilsangiz, pul qaytariladi: [rejalashtirilgan sovg‘a](/rejalashtirilgan-sovga/).\n\n> Sovg‘a yetkazilmasa, to‘langan summa balansga to‘liq qaytariladi. Savol bo‘lsa, [@StarsPaymeeSupport](https://t.me/StarsPaymeeSupport) orqali yozing. SovgaTG — mustaqil xizmat, Telegram’ning o‘z servisi emas.",
+  "faq": [
+    {
+      "q": "Tonnel yopilgani haqidagi xabar rostmi?",
+      "a": "Bu haqda hozircha faqat kanallarda tarqalgan post bor, Telegram yoki boshqa rasmiy manbada e’lon topilmadi. Aniq holatni platformaning o‘z ilovasidagi bildirishnomadan bilib olasiz."
+    },
+    {
+      "q": "Tonnel’dagi giftlarim o‘zi MRKT’ga o‘tadimi yoki biror narsa qilishim kerakmi?",
+      "a": "Postda giftlar avtomatik ko‘chirilishi aytilgan, lekin bu tartib tasdiqlanmagan. Hozircha balansni skrinshot qilib qo‘ying va ilova ichidagi xabarni kuting, hech qayerga hamyon ulamang."
+    },
+    {
+      "q": "TON hamyonimdagi NFT gift Tonnel yopilsa yo‘qolib qoladimi?",
+      "a": "Telegram e’loniga ko‘ra, blokcheynga chiqarilgan gift egasining doimiy nazoratida qoladi, shuning uchun u hamyoningizda turaveradi. Platforma balansida qolgan giftlar bilan nima bo‘lishi esa platforma e’lon qiladigan tartibga bog‘liq."
+    },
+    {
+      "q": "Giftlarni ko‘chirish uchun hamyon ulashni so‘rayotgan botga ishonsa bo‘ladimi?",
+      "a": "Yo‘q. Ko‘chirish rasman e’lon qilinmagan ekan, bunday so‘rov aldovning belgisi. Tranzaksiyani imzolasangiz, giftlar va tangalar begona hamyonga o‘tib ketishi mumkin."
+    },
+    {
+      "q": "Kripto hamyonsiz do‘stga NFT sovg‘ani qanday olsa bo‘ladi?",
+      "a": "SovgaTG botida kolleksion giftni tanlaysiz, do‘stingizning @username’ini yozasiz va Uzcard, Humo, Click, Payme yoki Paynet orqali so‘mda to‘laysiz. Aniq narx botda ko‘rsatiladi."
+    },
+    {
+      "q": "Telegram’ning rasmiy gift bozorida komissiya qancha?",
+      "a": "Telegram hujjatlarida foiz raqam bilan berilmagan. Sotuv oynasida sotilganda qo‘lingizga qancha tushishi ko‘rsatiladi — narx qo‘yishdan oldin shunga qarang."
+    },
+    {
+      "q": "NFT sovg‘ani do‘stimning tug‘ilgan kunida aniq vaqtda yetkazsa bo‘ladimi?",
+      "a": "Ha, rejalashtirilgan sovg‘a bilan: to‘lovni hozir qilasiz, sovg‘a siz tanlagan sana va daqiqada yetib boradi. Yetkazishdan oldin fikringiz o‘zgarsa, buyurtmani bekor qilib, pulni qaytarib olasiz."
+    }
+  ],
+  "keywords": [
+    "tonnel yopildi nft sovga",
+    "tonnel yopildimi",
+    "tonnel mrkt giftlar",
+    "tonnel giftlarni qaytarish",
+    "nft sovga qayerdan olish",
+    "telegram nft gift sotib olish so'mda",
+    "Tonnel закрывается",
+    "Tonnel переходит к MRKT",
+    "гифты Tonnel перенос MRKT",
+    "где купить NFT подарок Telegram",
+    "Tonnel вывести гифты"
+  ],
+  "related": [
+    "gram-earnings-qoldigi-tonnel-sovga-olish",
+    "nft-sovga-marketpleysdan-olish-xavfsizmi",
+    "getgems-ochilmasa-nft-sovga-olish",
+    "gram-migratsiya-xabari-nft-sovga-firibgarlik"
+  ],
+  "sources": [
+    {
+      "url": "https://telegram.org/blog/wear-gifts-blockchain-and-more",
+      "title": "Wear Collectible Gifts, Move Gifts to the Blockchain, Send Gifts to Channels, and More"
+    },
+    {
+      "url": "https://telegram.org/blog/gift-marketplace-and-more",
+      "title": "Gift Marketplace, Posting Several Stories at Once, Auto-Translate For Channels"
+    },
+    {
+      "url": "https://core.telegram.org/api/gifts",
+      "title": "Telegram Gifts"
+    }
+  ],
+  "intent": "Tonnel’da NFT gift yoki GRAM qoldirgan yoki u yerdan do‘stiga sovg‘a olmoqchi bo‘lgan Telegram foydalanuvchisi «Tonnel yopildimi, giftlarim MRKT’ga o‘tadimi, endi NFT sovg‘ani qayerdan olaman» deb qidiradi."
+}
