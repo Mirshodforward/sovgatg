@@ -1,0 +1,73 @@
+{
+  "slug": "telegram-gift-marketplace-gram-komissiya-sovga",
+  "date": "2026-12-08",
+  "reviewed": "2026-12-08",
+  "category": "nft",
+  "title": "Telegram Gift Marketplace 2% komissiya: rasmiymi, sovg‘a arzonlashadimi?",
+  "excerpt": "Telegram’da Stars’ga ishlaydigan rasmiy sovg‘a marketi bor, ammo «2% komissiya» haqidagi xabar tasdiqlanmagan. Komissiya sotuvchidan ushlanadi, shuning uchun sovg‘a o‘z-o‘zidan arzonlashmaydi.",
+  "content": "## Telegram Gift Marketplace rasmiymi?\n\nHa, Telegram ilovasida rasmiy sovg‘a marketi bor. Unda boshqa foydalanuvchilar sotayotgan noyob sovg‘alarni Telegram Stars’ga sotib olasiz. Telegram [rasmiy blogida](https://telegram.org/blog/welcome-messages-buttons-TG-13) uni xavfsiz va ishlatish oson market deb ta’riflagan.\n\nTelegram kanallarida tarqalgan bir postda esa uchta va’da bor: «2% komissiya», «pul kutishsiz, darhol tushadi» va «Sozlamalar → Money» bo‘limidagi hamyon. Uchalasi ham rasmiy manbalarda topilmadi. Postni tarqatgan kanal Telegram’ga tegishli ekani ham tasdiqlanmagan.\n\nBunday xabarlarni tekshirishning oddiy yo‘li bor: yangilikni telegram.org yoki fragment.com tasdiqlasa, fakt deb hisoblang. Faqat kanal postida bo‘lsa, ilovaning o‘zida chiqmaguncha unga tayanmang. Shunga o‘xshash holatlar [Telegram beta yangiliklari: nimasi rasmiy](/blog/telegram-beta-profil-balans-qr-kod-sovga/) maqolasida tahlil qilingan.\n\n## 2% komissiya va «pul darhol tushadi» degan gap haqiqatmi?\n\nHozircha ikkalasi ham tasdiqlanmagan. Komissiya 2% ga tushirilgani haqida rasmiy e’lon topilmadi. Pul darhol tushishi ham tasdiqlanmagan: Telegram’ning texnik hujjatida to‘lov muddati yozilmagan.\n\nHujjatda faqat hisoblash formulasi bor. Telegram’ning [mijoz konfiguratsiyasi sahifasiga](https://core.telegram.org/api/config) ko‘ra, kolleksion sovg‘ani Stars’ga qayta sotganda sotuvchi narxning bir qismini oladi. Bu qism server parametri bilan hisoblanadi, uning standart qiymati — 800. Ya’ni standart holatda sotuvchiga narxning 80% qoladi, komissiya 20% bo‘ladi.\n\nStandart qiymat bo‘yicha misol:\n\n| E’londagi narx | Sotib oluvchi to‘laydi | Sotuvchi oladi |\n|---|---|---|\n| 1 000 Stars | 1 000 Stars | 800 Stars |\n| 5 000 Stars | 5 000 Stars | 4 000 Stars |\n| 12 500 Stars | 12 500 Stars | 10 000 Stars |\n\n> Bu hujjatdagi standart qiymat, hozir amalda ishlayotgan foiz emas. Haqiqiy ulushni sotishdan oldin ilovaning o‘zida tekshiring.\n\n## Komissiya kamaysa, sovg‘a sotib oluvchi uchun arzonlashadimi?\n\nO‘z-o‘zidan arzonlashmaydi. Formulaga ko‘ra, komissiya sotuvchi oladigan summadan ushlanadi. Siz e’londagi narxni to‘laysiz, ulush esa sotuvchining daromadidan chiqadi.\n\nNarxni sotuvchining o‘zi qo‘yadi. Telegram’ning [Gift Marketplace e’loniga](https://telegram.org/blog/gift-marketplace-and-more) ko‘ra, sotuvchi kolleksion sovg‘ani profilida ochadi, «Sell» tugmasini bosadi va narxni Stars’da kiritadi. Komissiya kamaysa, ba’zi sotuvchilar narxni tushirishi, boshqalari esa farqni o‘ziga qoldirishi mumkin.\n\nShuning uchun komissiya haqidagi yangilikni kutib o‘tirishning foydasi kam. Do‘stingizga yoqadigan aniq nusxani tanlang va uning narxini bugun bir necha joyda solishtiring. Nusxalar bir-biridan model, fon va belgi bilan farq qiladi, bu atamalar [NFT sovg‘a atamalari](/blog/nft-sovga-atamalari-lugati-model-fon-floor/) maqolasida tushuntirilgan.\n\n## Rasmiy marketdan do‘stga NFT sovg‘ani qanday yuborish mumkin?\n\nTelegram ichida buning uchun Stars balansi kerak. Tartib [Telegram blogida](https://telegram.org/blog/welcome-messages-buttons-TG-13) shunday tasvirlangan:\n\n1. Do‘stingiz profilini oching va ⋮ yoki ⋯ tugmasini bosing.\n2. «Send a Gift» bandini tanlang.\n3. «Collectible» filtrini yoqing: boshqa foydalanuvchilar sotayotgan, upgrade qilingan noyob sovg‘alar chiqadi.\n4. Nusxani tanlang va narxini Stars’da ko‘ring. Balansingizda shuncha Stars bo‘lishi kerak.\n5. Imzo va tabrik qo‘shing: marketdan olingan sovg‘alarga ham imzo va izoh yozish mumkin.\n6. To‘lovni tasdiqlang va do‘stingizdan sovg‘a kelganini so‘rab qo‘ying.\n\nStars balansingiz bo‘lmasa, so‘mda to‘lash yo‘li quyida, oxirgi bo‘limda.\n\n## Sotib olishdan oldin nimani tekshirish kerak?\n\nKolleksion sovg‘a oddiy giftdan qimmatroq bo‘lishi mumkin, shuning uchun to‘lovdan oldin bir necha daqiqa ajrating:\n\n- **@username.** Do‘stingiz username’ini harfma-harf solishtiring. Bitta harf farq qiladigan begona akkauntlar uchraydi.\n- **Nusxa.** Model, fon va belgini do‘stingizning didiga moslang. Qimmat nusxani bilintirmay so‘rab olgan ma’qul, bu haqda [tug‘ilgan kunga NFT sovg‘a tanlash](/blog/tugilgan-kunga-nft-sovga-tanlash/) maqolasida yozilgan.\n- **Narx.** Ichki marketda narx Stars’da, vositachida so‘mda ko‘rsatiladi. Yakuniy summani bir xil valyutaga keltirib solishtiring.\n- **Tabrik matni.** Imzo va izohni oldindan yozib qo‘ying, to‘lov oynasida shoshilib xato qilmaysiz.\n- **Sana.** Sovg‘a aniq kunda yetishi kerak bo‘lsa, uni oldindan rejalashtirish mumkin.\n- **To‘lov joyi.** Faqat Telegram ilovasi ichida yoki o‘zingiz bilgan botda to‘lang. Chatda yuborilgan begona havolalar orqali to‘lamang.\n\n## Gram bilan to‘lash uchun nima kerak va Gram Wallet nima?\n\nKanal postida Gram ham tilga olingan. Gram Wallet haqida rasmiy [foydalanish shartlarida](https://telegram.org/tos/gram) quyidagilar yozilgan:\n\n- Gram Wallet — Telegram ilovalariga ulangan, ixtiyoriy va saqlovchisiz (non-custodial) hamyon.\n- U orqali sovg‘alar, username’lar va kolleksion raqamlar uchun to‘lash mumkin.\n- Hamyonni Panamada ro‘yxatdan o‘tgan RAZOR UNIVERSAL CORP. kompaniyasi boshqaradi.\n- Gram Wallet hamma mamlakatda mavjud bo‘lmasligi mumkin, O‘zbekistonda ishlashini ilovaning o‘zida tekshiring.\n- Blokcheyndagi tranzaksiyalar yakuniy: yuborilgan mablag‘ni ortga qaytarib bo‘lmaydi deb hisoblang.\n\nPostdagi «Sozlamalar → Money» bo‘limi va u orqali pul o‘tkazish yoki sovg‘a olish rasmiy sahifalarda topilmadi.\n\nDo‘stga sovg‘a yuborish uchun hamyon umuman shart emas, uning @username’i yetadi. Tanganing nomi o‘zgargani haqida [Toncoin Gram bo‘ldi](/blog/toncoin-gram-nomi-nft-sovgaga-tasiri/), Fragment’dagi yangi yozuv haqida [Fragment’da Telegram Messenger hamyoni](/blog/fragment-telegram-messenger-hamyon-nft-sovga/) maqolalarini o‘qing.\n\n## «Arzon komissiya» reklamasida qanday aldovlardan ehtiyot bo‘lish kerak?\n\n«Past komissiya» va «tezkor to‘lov» — firibgarlar ko‘p ishlatadigan va’dalar. Gram Wallet shartlariga ko‘ra, tashqi NFT marketlari hamyon operatoriga aloqador emas va u ularni boshqarmaydi. Demak, tashqi saytda muammo chiqsa, hamyon operatoriga murojaat qilib yordam olishga umid qilmang.\n\nQuyidagi belgilardan birini ko‘rsangiz, to‘xtang:\n\n- «Komissiyasiz sotish» uchun hamyonning kalit so‘zlari (seed phrase) so‘raladi.\n- Telegram SMS kodi yoki bulutli parol so‘raladi.\n- Postdagi havola orqali hamyon ulash yoki tranzaksiyani imzolash talab qilinadi.\n- «Avval Gram yuboring, keyin sovg‘a keladi» deyishadi.\n\n> Blokcheyn tranzaksiyasi yakuniy. Aldovchiga ketgan mablag‘ni qaytarish juda qiyin, shuning uchun avval tekshiring, keyin to‘lang.\n\nIchki bozor, tashqi marketpleys va vositachi qanday farq qilishi [NFT sovg‘a marketpleysi](/blog/nft-sovga-marketpleysdan-olish-xavfsizmi/) maqolasida batafsil yozilgan.\n\n## Stars, Gram yoki so‘m: do‘stga NFT sovg‘ani qaysi yo‘l bilan olgan qulay?\n\n| Yo‘l | Nima kerak | Kimga mos |\n|---|---|---|\n| Telegram ichidagi market | Stars balansi | Stars’i bor foydalanuvchiga |\n| Gram Wallet | Hamyon, Gram va mamlakatingizda xizmat ishlashi | Kriptoni ishlatib yurganlarga |\n| SovgaTG | Do‘stning @username’i va so‘mda to‘lov | Stars ham, kripto ham yo‘q bo‘lsa |\n\nSovgaTG’da kolleksion NFT gift bozor narxi va xizmat haqi bilan sotib olinadi. Aniq narx botda ko‘rsatiladi, shuning uchun narxni botda tekshiring. To‘lov Uzcard, Humo, Click, Payme, Paynet yoki bot balansi orqali so‘mda qilinadi. Ro‘yxatdan o‘tish, parol, SMS kod, xalqaro karta yoki VPN kerak emas.\n\nYana ikki imkoniyat bor:\n\n- [NFT sovg‘ani ijaraga olish](/nft-sovga-ijara/) — 1 kundan boshlab, masalan bayram kuni uchun.\n- [Rejalashtirilgan sovg‘a](/rejalashtirilgan-sovga/) — bugun to‘laysiz, sovg‘a belgilangan sana va daqiqada yetadi. Narxga 0–12% muddat ustamasi qo‘shiladi, yetkazishdan oldin bekor qilib, pulni qaytarib olish mumkin.\n\nSovg‘a yetkazilmasa, to‘langan summa balansga to‘liq qaytadi. Nusxa tanlash tartibi [NFT gift sotib olish](/nft-gift-sotib-olish/) sahifasida. Buyurtma [@StarsPaymee_bot](https://t.me/StarsPaymee_bot) orqali beriladi, savollar bo‘lsa [@StarsPaymeeSupport](https://t.me/StarsPaymeeSupport)ga yozing. SovgaTG mustaqil xizmat, Telegram bilan hamkorlik qilishini da’vo qilmaydi.",
+  "faq": [
+    {
+      "q": "Telegram sovg‘a marketida komissiyani kim to‘laydi — sotuvchimi yoki sotib oluvchimi?",
+      "a": "Telegram’ning texnik hujjatidagi formulaga ko‘ra, ulush sotuvchiga tushadigan summadan ushlanadi. Siz sotib oluvchi sifatida e’londagi narxni to‘laysiz."
+    },
+    {
+      "q": "Do‘stimga sovg‘ani rasmiy marketdan olsam, unga imzo va tabrik yoza olamanmi?",
+      "a": "Ha. Telegram marketdan olinadigan sovg‘alarga ham imzo va izoh qo‘shish imkonini bergan. Tabrikni to‘lovni tasdiqlashdan oldin yozasiz."
+    },
+    {
+      "q": "Telegram’da «Sozlamalar → Money» bo‘limi chiqmayapti, nima qilsam bo‘ladi?",
+      "a": "Bu bo‘lim rasmiy sahifalarda topilmadi, ilovangizda yo‘qligi nosozlik degani emas. Sovg‘a yuborish uchun u kerak ham emas: profildagi «Send a Gift» yoki do‘stning @username’i yetadi."
+    },
+    {
+      "q": "Gram Wallet O‘zbekistonda ishlaydimi?",
+      "a": "Rasmiy shartlarda Gram Wallet hamma mamlakatda bo‘lmasligi mumkinligi aytilgan, O‘zbekiston bo‘yicha alohida ma’lumot yo‘q. Ilovani ochib, hamyon sizda chiqadimi, tekshirib ko‘ring."
+    },
+    {
+      "q": "Kolleksion sovg‘ani sotsam, pul darhol tushadimi?",
+      "a": "Telegram hujjatida pul qancha vaqtda tushishi ko‘rsatilmagan, «darhol» degan va’da ham tasdiqlanmagan. To‘lovni tezlatamiz deb kod yoki kalit so‘zlarni so‘ragan odamga ishonmang."
+    },
+    {
+      "q": "Stars ham, Gram ham bo‘lmasa, do‘stga NFT sovg‘ani qanday olsam bo‘ladi?",
+      "a": "SovgaTG botida kolleksion giftni tanlab, Uzcard, Humo, Click, Payme yoki Paynet orqali so‘mda to‘laysiz, sovg‘a do‘stingizning @username’iga boradi. Narxni botda tekshiring."
+    }
+  ],
+  "keywords": [
+    "telegram gift marketplace",
+    "telegram sovg‘a marketi",
+    "nft sovg‘a komissiya",
+    "telegram gift marketplace 2%",
+    "gram bilan nft sovg‘a sotish",
+    "telegram marketplace rasmiymi",
+    "nft sovg‘a sotib olish so‘mda",
+    "telegram маркетплейс подарков",
+    "комиссия 2% telegram gift marketplace",
+    "продать подарок telegram за gram",
+    "купить nft подарок telegram"
+  ],
+  "related": [
+    "nft-sovga-marketpleysdan-olish-xavfsizmi",
+    "telegram-beta-profil-balans-qr-kod-sovga",
+    "toncoin-gram-nomi-nft-sovgaga-tasiri",
+    "fragment-telegram-messenger-hamyon-nft-sovga"
+  ],
+  "sources": [
+    {
+      "url": "https://telegram.org/blog/welcome-messages-buttons-TG-13",
+      "title": "Welcome Messages, Buttons in Messages and Signed Gifts"
+    },
+    {
+      "url": "https://telegram.org/blog/gift-marketplace-and-more",
+      "title": "Gift Marketplace, Posting Several Stories at Once, Auto-Translate For Channels"
+    },
+    {
+      "url": "https://core.telegram.org/api/config",
+      "title": "Client configuration"
+    },
+    {
+      "url": "https://telegram.org/tos/gram",
+      "title": "Terms of Service for Gram Wallet"
+    }
+  ],
+  "intent": "Do'stiga NFT sovg'a olmoqchi bo'lgan foydalanuvchi «Telegram Gift Marketplace 2% komissiya Gram» deb qidiradi: bu rasmiymi va sovg'a olish arzonlashib, osonlashadimi, shuni bilmoqchi."
+}
