@@ -1,0 +1,81 @@
+{
+  "slug": "nft-sovga-craft-qilish-yoqish",
+  "date": "2026-12-11",
+  "reviewed": "2026-12-11",
+  "category": "nft",
+  "title": "NFT sovg‘a craft qilish: qanday ishlaydi, sovg‘alar yonib ketadimi?",
+  "excerpt": "Ha, yonadi: craft muvaffaqiyatli bo‘lsa ham, bo‘lmasa ham, qo‘yilgan NFT sovg‘alar qayta ishlatilmaydi. Bir turdagi 1–4 ta sovg‘a qo‘yiladi, muvaffaqiyat foizi ilovada ko‘rinadi.",
+  "content": "**NFT sovg‘ani craft qilsangiz, qo‘yilgan sovg‘alarning hammasi yonadi** — yangi sovg‘a chiqsa ham, chiqmasa ham. Shuning uchun do‘stingizga atalgan yoki esdalik bo‘lib qolgan nusxani qo‘yishdan oldin o‘zingizdan so‘rang: undan butunlay ayrilishga tayyormisiz?\n\n## NFT sovg‘ani craft qilish nima va upgrade’dan farqi nimada?\n\nCrafting (hunarmandchilik) — qo‘lingizdagi kolleksion sovg‘alarni birlashtirib, yangisini olishga urinish. Omad kelsa, Uncommon, Rare, Epic yoki Legendary versiya chiqadi. [Telegram blogiga](https://telegram.org/blog/crafting-android-design-and-more) ko‘ra, ularning rasmi va effektlari o‘zgacha bo‘ladi.\n\nJarayon qisqacha shunday:\n\n1. Bir turdagi 1–4 ta kolleksion sovg‘a tanlanadi.\n2. Ilova shu to‘plam uchun muvaffaqiyat ehtimolini foizda ko‘rsatadi.\n3. Craft bajariladi: qo‘yilgan sovg‘alar yonadi, omad kelsa, bitta yangi kolleksion sovg‘a chiqadi.\n\nIlovada aynan qaysi tugmalar bosilishi biz tekshirgan rasmiy sahifalarda yozilmagan.\n\nCrafting’ni upgrade bilan adashtirmang. Upgrade oddiy giftni kolleksionga aylantiradi, crafting esa tayyor kolleksion sovg‘alardan boshlanadi.\n\n| Savol | Upgrade | Crafting |\n|---|---|---|\n| Nima qo‘yiladi? | Oddiy gift | 1–4 ta bir turdagi kolleksion sovg‘a |\n| Nima chiqadi? | Kolleksion sovg‘a | Omad kelsa, yangi kolleksion sovg‘a |\n| Qo‘yilgan sovg‘a nima bo‘ladi? | Kolleksionga aylanadi | Natijadan qat’i nazar yonadi |\n\nYana bir farq bor: ayrim modellar faqat crafting uchun ajratilgan. [Rasmiy hujjatda](https://core.telegram.org/api/gifts) ular upgrade’ning oldindan ko‘rish oynasida chiqmasligi kerakligi aytilgan. Demak, u yerda ko‘rmagan modelingiz craft natijasida uchrashi mumkin.\n\nModel, fon va belgi so‘zlari yangi bo‘lsa, avval [NFT sovg‘a atamalari lug‘atini](/blog/nft-sovga-atamalari-lugati-model-fon-floor/) o‘qing: craft oldidan ular kerak bo‘ladi.\n\n## Sovg‘ani yoqish nima: craft muvaffaqiyatsiz bo‘lsa, sovg‘alar yo‘qoladimi?\n\nHa, yo‘qoladi. «Yoqish» (inglizcha burn) sovg‘aning yo‘q qilinishini bildiradi. [Telegram hujjatiga](https://core.telegram.org/api/gifts) ko‘ra, natija qanday bo‘lishidan qat’i nazar, craft’ga qo‘yilgan barcha sovg‘alar yonadi va boshqa ishlatilmaydi.\n\nMisol: siz 3 ta bir turdagi sovg‘a qo‘ydingiz.\n\n- **Muvaffaqiyatli bo‘lsa:** uchalasi yonadi, o‘rniga bitta yangi kolleksion sovg‘a olasiz.\n- **Muvaffaqiyatsiz bo‘lsa:** uchalasi yonadi, yangi sovg‘a ham chiqmaydi.\n\n«Yongan» (burned) belgisi sovg‘a boshqa kolleksion sovg‘ani yaratishga [ishlatib bo‘linganini](https://core.telegram.org/constructor/starGiftUnique) bildiradi. Uni endi do‘stingizga o‘tkazishga yoki yana craft’ga qo‘yishga umid qilmang.\n\nBitta istisno bor. Craft texnik sababdan umuman bajarilmasa, yonish qoidasi qo‘llanmaydi. Masalan, sovg‘alar turi har xil, sovg‘a craft qilinmaydigan yoki uning sanasi hali kelmagan bo‘lsa. Buni omadsiz urinish bilan adashtirmang: omad kelmasa, sovg‘alar yonadi.\n\n> Yongan sovg‘ani tiklash yoki Stars’ni qaytarish tartibi biz tekshirgan rasmiy sahifalarda topilmadi. Qaror qilayotganda «qaytmaydi» deb hisoblang.\n\nTelegram kanallarida tarqalgan «shuncha sovg‘a yoqildi» degan raqamlarga qarab qaror qilmang: rasmiy sahifalarda bunday statistikani uchratmadik.\n\n## Qaysi sovg‘alarni craft qilish mumkin va qaysilarini yo‘q?\n\nCraft uchun o‘zingizga tegishli, bir xil turdagi [1 tadan 4 tagacha kolleksion sovg‘a](https://core.telegram.org/method/payments.craftStarGift) kerak. Ikki xil kolleksiyadan olingan sovg‘alar birga ishlamaydi.\n\n| Holat | Craft bo‘ladimi? | Sababi |\n|---|---|---|\n| Oddiy gift, upgrade qilinmagan | Yo‘q | Faqat kolleksion sovg‘a qo‘yiladi |\n| Har xil turdagi kolleksion sovg‘alar | Yo‘q | Turi bir xil bo‘lishi shart |\n| Sovg‘aning craft sanasi kelmagan | Hozircha yo‘q | Ayrim sovg‘alarda boshlanish sanasi bor |\n| Birinchi qo‘yilgan sovg‘a TON blokcheynida | Yo‘q | Uning ID’si yangi sovg‘aga o‘tadi |\n| Bir turdagi, o‘zingizniki va craft’ga ochiq | Ha | Shartlar bajarilgan |\n\nTON’dagi sovg‘ani ikkinchi, uchinchi yoki to‘rtinchi qilib qo‘yish mumkinligi bu maqolada tasdiqlanmagan. Rasmiy cheklov faqat birinchisi haqida yozilgan.\n\nHamma kolleksiya ham mos kelavermaydi: [Telegram FAQ](https://telegram.org/faq) faqat «ayrim sovg‘alar» haqida gapiradi. To‘liq ro‘yxatni topmadik, shuning uchun o‘z sovg‘angizni ilovada tekshiring.\n\nNusxa yetishmasa, shu turdagi sotuvga qo‘yilgan kolleksion sovg‘alar orasidan qidirish imkoni bor. Lekin craft uchun olingan nusxa ham boshqalari qatori yonadi.\n\n## Muvaffaqiyat foizi qanday hisoblanadi va uni oshirsa bo‘ladimi?\n\nHar bir sovg‘aning o‘z ulushi bor, umumiy ehtimol esa shu [ulushlar yig‘indisiga](https://core.telegram.org/api/gifts) teng. Ikkita sovg‘a qo‘ysangiz, ikkalasining ulushi qo‘shiladi, uchinchisi ustiga o‘zinikini qo‘shadi. Tayyor natijani ilova foizda ko‘rsatadi, o‘zingiz hisoblashingiz shart emas.\n\nNatijaga ikki yo‘l bilan ta’sir qilish mumkin:\n\n- **Sovg‘a qo‘shish.** Har bir qo‘shimcha sovg‘a ehtimolni oshiradi, ammo yonadigan nusxa ham bittaga ko‘payadi.\n- **Bir xil xususiyatlarni tanlash.** Modeli, foni yoki belgisi bir xil sovg‘alar qo‘yilsa, o‘sha xususiyat yangi sovg‘ada chiqishi ehtimoli ortadi. Bu kafolat emas.\n\nDo‘stingiz ma’lum bir fonni yoqtirsa, ikkinchi yo‘l foydali. Uncommon, Rare, Epic va Legendary’ning har biri qanday ehtimol bilan chiqishi esa biz ko‘rgan rasmiy sahifalarda yozilmagan. «Legendary chiqarish siri»ni sotayotganlarga ishonmang.\n\n## Craft qilishdan oldin nimani tekshirish kerak?\n\nTasdiqlashdan keyin ortga yo‘l yo‘q deb hisoblang. Avval quyidagilarni ko‘rib chiqing:\n\n1. **Turini solishtiring.** Sovg‘alarning hammasi bir turdagi kolleksion va sizning akkauntingizda bo‘lsin.\n2. **Sanasini ko‘ring.** Ayrim sovg‘alar ma’lum kundan keyingina craft’ga ochiladi.\n3. **Birinchi sovg‘ani tekshiring.** U TON blokcheyniga ko‘chirilgan bo‘lmasin.\n4. **Foizni o‘qing.** Past ko‘rinsa, nusxa qo‘shishga yoki umuman craft qilmaslikka hali vaqt bor.\n5. **Esdaliklarni ajrating.** Yaqin odamdan kelgan, [izohi va yuboruvchi ismi saqlangan sovg‘ani](/blog/nft-sovga-izohi-va-yuboruvchi-imzosi/) qo‘ymagan ma’qul.\n6. **To‘lovga e’tibor bering.** Craft uchun alohida haq olinish-olinmasligi bu maqolada tasdiqlanmagan. Ekranda summa chiqsa, rozilik berishdan oldin o‘qing.\n7. **Eng yomon natijani tasavvur qiling.** Hammasi yonib, hech narsa chiqmasa afsuslanasizmi? Afsuslansangiz, to‘xtang.\n\n> «Sovg‘angizni menga o‘tkazing, Legendary qilib qaytaraman» degan taklif — aldov belgisi. Craft faqat o‘z akkauntingizdagi sovg‘alar bilan qilinadi. Begonaga sovg‘a ham, kirish kodi ham bermang.\n\n## Do‘stga sovg‘a: craft qilib berasizmi yoki tayyor nusxa yuborasizmi?\n\nSana yoki model aniq bo‘lsa, tayyor nusxa yuboring. Craft natijasi oldindan noma’lum, tug‘ilgan kun oldidan sovg‘asiz qolish ham mumkin.\n\n| Vaziyat | Nima qilgan ma’qul |\n|---|---|\n| Tug‘ilgan kun ertaga | Tayyor nusxa: sovg‘a omadga bog‘liq bo‘lmaydi |\n| Do‘stingiz aniq model yoki fon so‘ragan | Tayyor nusxa: nima yuborayotganingizni ko‘rib olasiz |\n| Bir turdagi ortiqcha nusxalar va vaqt bor | Craft qilib ko‘rish mumkin |\n| Qo‘lingizdagi sovg‘a kimdandir esdalik | Craft qilmang, saqlang |\n| Do‘stingizning o‘zi craft qilishni yoqtiradi | U yig‘ayotgan turdagi nusxani yuboring |\n\nOxirgi holatda do‘stingiz qaysi turni yig‘ayotganini oldindan so‘rang: boshqa turdagi sovg‘a uning craft’iga qo‘shilmaydi. So‘rash noqulay bo‘lsa, [tug‘ilgan kunga NFT tanlash](/blog/tugilgan-kunga-nft-sovga-tanlash/) bo‘yicha maslahatlar yordam beradi.\n\nTayyor nusxani SovgaTG orqali [so‘mda sotib olib](/nft-gift-sotib-olish/), do‘stingizning @username’iga yuborasiz. Narxni [@StarsPaymee_bot](https://t.me/StarsPaymee_bot) ichida tekshiring. Parol, SMS kod yoki xalqaro karta kerak emas. Sovg‘a yetkazilmasa, to‘langan summa bot balansiga to‘liq qaytadi.\n\nBayramgacha hali vaqt bo‘lsa, [rejalashtirilgan sovg‘a](/rejalashtirilgan-sovga/) ham bor: bugun to‘laysiz, sovg‘a belgilangan kun va daqiqada o‘zi boradi.\n\n## Craft qilmasangiz, kolleksion sovg‘a bilan yana nima qilish mumkin?\n\nSovg‘ani esdalik qilib o‘zingizda saqlashingiz mumkin. [Telegram FAQ](https://telegram.org/faq) yana uch yo‘lni ko‘rsatadi:\n\n- **Boshqa odamga o‘tkazish.** Ortiqcha nusxa yaqin do‘stga tayyor tabrik bo‘ladi.\n- **Gift Marketplace’da Stars evaziga sotish.** Sovg‘a yonmaydi, yangi egasiga o‘tadi.\n- **TON blokcheyniga ko‘chirish.** Keyin craft qilmoqchi bo‘lsangiz, shoshilmang: TON’dagi nusxani birinchi o‘ringa qo‘yib bo‘lmaydi.\n\nSizga oddiy, hali kolleksionga aylanmagan gift kelgan bo‘lsa, tanlov boshqacha. Uni saqlash, Stars’ga aylantirish yoki upgrade qilish farqini [kelgan sovg‘a haqidagi maqolada](/blog/telegram-sovga-keldi-nima-qilish/) tushuntirganmiz.",
+  "faq": [
+    {
+      "q": "Yongan NFT sovg‘ani qaytarib bo‘ladimi?",
+      "a": "Bunday imkoniyat rasmiy sahifalarda ko‘rsatilmagan: Telegram yongan sovg‘adan boshqa foydalanib bo‘lmasligini yozadi. «Tiklab beraman» deb pul so‘raganlarga ishonmang."
+    },
+    {
+      "q": "Bitta sovg‘a bilan ham craft qilsa bo‘ladimi?",
+      "a": "Ha, Telegram hujjatida eng kam miqdor bitta deb berilgan. Lekin bunda ehtimol faqat o‘sha sovg‘aning ulushiga teng bo‘ladi, sovg‘aning o‘zi esa baribir yonadi."
+    },
+    {
+      "q": "Oddiy, upgrade qilinmagan Telegram giftni craft qilish mumkinmi?",
+      "a": "Yo‘q, u avval kolleksionga aylanishi kerak. Shundan keyin ham craft’ga ochiq yoki yo‘qligini ilovada ko‘ring, chunki bu barcha sovg‘alarga tegishli emas."
+    },
+    {
+      "q": "4 ta sovg‘a qo‘ysam, yangi sovg‘a aniq chiqadimi?",
+      "a": "Yo‘q, to‘rtta — ruxsat etilgan eng ko‘p miqdor, xolos. Haqiqiy ehtimol sovg‘alarning ulushiga bog‘liq, uni tasdiqlashdan oldin ekrandagi foizdan bilib olasiz."
+    },
+    {
+      "q": "Craft’dan chiqqan sovg‘ada eski raqam saqlanadimi?",
+      "a": "Bu tasdiqlanmagan. Rasmiy hujjatda faqat birinchi sovg‘aning ichki ID’si yangisiga o‘tishi yozilgan, raqam haqida gap yo‘q. Raqami siz uchun qadrli nusxani qo‘ymang."
+    },
+    {
+      "q": "Do‘stim men yuborgan NFT sovg‘ani craft’da ishlatsa, u yo‘qoladimi?",
+      "a": "Ha, siz yuborgan nusxa yonadi. Sovg‘a endi do‘stingizniki, qarorni u qabul qiladi. Siz uchun qadrli bo‘lsa, uni esdalikka saqlab qo‘yishini oldindan so‘rang."
+    },
+    {
+      "q": "Craft uchun alohida Stars to‘lanadimi?",
+      "a": "Biz tekshirgan rasmiy sahifalarda bu haqda aniq ma’lumot topilmadi. Tasdiqlash oynasidagi yozuvni diqqat bilan o‘qing va to‘lovni faqat Telegram ilovasining o‘zida qiling."
+    }
+  ],
+  "keywords": [
+    "NFT sovg‘a craft qilish",
+    "Telegram sovg‘ani yoqish nima",
+    "Telegram gift crafting",
+    "kolleksion sovg‘ani craft qilish",
+    "NFT sovg‘a yonib ketdi",
+    "crafting va upgrade farqi",
+    "craft muvaffaqiyat foizi",
+    "крафт подарков в Телеграм",
+    "как крафтить NFT подарки Telegram",
+    "сжигание подарков Telegram",
+    "шанс крафта подарка Телеграм"
+  ],
+  "related": [
+    "nft-sovga-atamalari-lugati-model-fon-floor",
+    "telegram-sovga-keldi-nima-qilish",
+    "tugilgan-kunga-nft-sovga-tanlash",
+    "nft-sovga-izohi-va-yuboruvchi-imzosi"
+  ],
+  "sources": [
+    {
+      "url": "https://telegram.org/blog/crafting-android-design-and-more",
+      "title": "Android Redesign, Group Ownership Transfer, Gift Crafting, Colored Bot Buttons"
+    },
+    {
+      "url": "https://telegram.org/faq",
+      "title": "Telegram FAQ"
+    },
+    {
+      "url": "https://core.telegram.org/constructor/starGiftUnique",
+      "title": "starGiftUnique"
+    },
+    {
+      "url": "https://core.telegram.org/api/gifts",
+      "title": "Telegram Gifts"
+    },
+    {
+      "url": "https://core.telegram.org/method/payments.craftStarGift",
+      "title": "payments.craftStarGift"
+    }
+  ],
+  "intent": "Kolleksion NFT sovg‘asi bor yoki do‘stiga sovg‘a qilmoqchi bo‘lgan foydalanuvchi «NFT sovg‘a craft qilish», «sovg‘ani yoqish nima» deb qidiradi: crafting qanday ishlaydi, sovg‘alar yo‘qoladimi va nimani hisobga olish kerak."
+}
